@@ -10,44 +10,49 @@
     
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Montserrat', sans-serif; background-color: #111; color: #eee; line-height: 1.6; }
         
-        /* 导航栏 */
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: rgba(17, 17, 17, 0.95); position: fixed; width: 100%; top: 0; z-index: 100; border-bottom: 1px solid #333; }
-        .logo { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 700; letter-spacing: 2px; color: #d4af37; text-decoration: none; text-transform: uppercase; }
-        .nav-links a { color: #eee; text-decoration: none; margin-left: 30px; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s; }
-        .nav-links a:hover { color: #d4af37; }
+        /* 核心改动：底色换成高级香槟米白，文字换成深灰 */
+        body { font-family: 'Montserrat', sans-serif; background-color: #faf8f5; color: #333; line-height: 1.6; }
         
-        /* 首屏 Hero (修复了路径，去掉了 images/) */
-        .hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('L6002-1.jpg') center/cover no-repeat; }
-        .hero-content h1 { font-family: 'Playfair Display', serif; font-size: 56px; color: #fff; margin-bottom: 20px; letter-spacing: 2px; }
-        .hero-content p { font-size: 16px; max-width: 600px; margin: 0 auto 40px; font-weight: 300; letter-spacing: 1px; color: #ddd; }
-        .btn { display: inline-block; padding: 15px 40px; border: 1px solid #d4af37; color: #d4af37; text-decoration: none; text-transform: uppercase; letter-spacing: 2px; font-size: 14px; transition: all 0.3s; }
-        .btn:hover { background: #d4af37; color: #111; }
+        /* 导航栏：半透明白色 */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 50px; background: rgba(250, 248, 245, 0.95); position: fixed; width: 100%; top: 0; z-index: 100; border-bottom: 1px solid #e0dcd3; }
+        .logo { font-family: 'Playfair Display', serif; font-size: 24px; font-weight: 700; letter-spacing: 2px; color: #b8962e; text-decoration: none; text-transform: uppercase; }
+        .nav-links a { color: #333; text-decoration: none; margin-left: 30px; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s; }
+        .nav-links a:hover { color: #b8962e; }
+        
+        /* 首屏 Hero：减去黑色遮罩，用非常淡的渐变让文字清晰，露出原图的美 */
+        .hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: linear-gradient(rgba(255,255,255,0.2), rgba(0,0,0,0.4)), url('L6002-1.jpg') center/cover no-repeat; }
+        .hero-content h1 { font-family: 'Playfair Display', serif; font-size: 56px; color: #fff; margin-bottom: 20px; letter-spacing: 2px; text-shadow: 2px 2px 10px rgba(0,0,0,0.5); } /* 加了文字阴影，保证在白婚纱上也能看清 */
+        .hero-content p { font-size: 16px; max-width: 600px; margin: 0 auto 40px; font-weight: 400; letter-spacing: 1px; color: #fff; text-shadow: 1px 1px 5px rgba(0,0,0,0.5); }
+        .btn { display: inline-block; padding: 15px 40px; border: 1px solid #fff; color: #fff; background: rgba(0,0,0,0.2); text-decoration: none; text-transform: uppercase; letter-spacing: 2px; font-size: 14px; transition: all 0.3s; }
+        .btn:hover { background: #fff; color: #333; }
 
-        /* 新增：作品展示区 Collections */
-        .collections { padding: 80px 20px; background: #111; text-align: center; }
+        /* 作品展示区 */
+        .collections { padding: 100px 20px; background: #faf8f5; text-align: center; }
         .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
-        .gallery img { width: 100%; height: 350px; object-fit: cover; border-radius: 5px; border: 1px solid #333; transition: transform 0.3s, border-color 0.3s; }
-        .gallery img:hover { transform: scale(1.03); border-color: #d4af37; }
+        .gallery img { width: 100%; height: 380px; object-fit: cover; border-radius: 2px; box-shadow: 0 4px 15px rgba(0,0,0,0.05); transition: transform 0.3s; }
+        .gallery img:hover { transform: translateY(-5px); }
         
-        /* 服务区块 */
-        .services { padding: 100px 20px; text-align: center; background: #1a1a1a; }
-        .section-title { font-family: 'Playfair Display', serif; font-size: 36px; color: #d4af37; margin-bottom: 50px; }
+        /* 服务区块：白底 */
+        .services { padding: 100px 20px; text-align: center; background: #fff; }
+        .section-title { font-family: 'Playfair Display', serif; font-size: 36px; color: #b8962e; margin-bottom: 50px; }
         .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 40px; max-width: 1200px; margin: 0 auto; }
-        .card { background: #222; padding: 40px 20px; border: 1px solid #333; transition: all 0.3s; }
-        .card:hover { border-color: #d4af37; transform: translateY(-5px); }
-        .card h3 { font-family: 'Playfair Display', serif; font-size: 22px; color: #fff; margin-bottom: 15px; }
-        .card p { font-size: 14px; color: #999; }
+        .card { background: #faf8f5; padding: 40px 20px; border: 1px solid #e0dcd3; transition: all 0.3s; }
+        .card:hover { border-color: #b8962e; box-shadow: 0 10px 20px rgba(0,0,0,0.05); transform: translateY(-5px); }
+        .card h3 { font-family: 'Playfair Display', serif; font-size: 22px; color: #333; margin-bottom: 15px; }
+        .card p { font-size: 14px; color: #666; }
         
         /* 联系区块 */
-        .contact { padding: 80px 20px; text-align: center; background: #111; border-top: 1px solid #333; }
-        .contact h2 { font-family: 'Playfair Display', serif; font-size: 32px; margin-bottom: 30px; color: #fff; }
+        .contact { padding: 80px 20px; text-align: center; background: #faf8f5; border-top: 1px solid #e0dcd3; }
+        .contact h2 { font-family: 'Playfair Display', serif; font-size: 32px; margin-bottom: 20px; color: #333; }
+        .contact p { color: #666; margin-bottom: 40px; }
         .contact-btns { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
+        
+        /* WhatsApp 绿色，Email 金色 */
         .btn-wa { background: #25D366; color: #fff; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
         .btn-wa:hover { background: #128C7E; }
-        .btn-email { background: #d4af37; color: #111; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
-        .btn-email:hover { background: #b8962e; }
+        .btn-email { background: #b8962e; color: #fff; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .btn-email:hover { background: #9a7b22; }
         
         @media (max-width: 768px) {
             .hero-content h1 { font-size: 36px; }
@@ -68,6 +73,7 @@
         </div>
     </nav>
 
+    <!-- 首屏大图 -->
     <section class="hero">
         <div class="hero-content">
             <h1>Crafting Your Dream Gown</h1>
@@ -76,11 +82,10 @@
         </div>
     </section>
 
-    <!-- 这里是你上传的图片展示区 -->
+    <!-- 你的图片展示区 -->
     <section id="collections" class="collections">
         <h2 class="section-title">Our Collections</h2>
         <div class="gallery">
-            <!-- 这里我调用了你上传的另外几张图，如果不想要哪张，把那一行 <img> 删掉即可 -->
             <img src="L6002-1.jpg" alt="Bridal Gown">
             <img src="L6002-2.jpg" alt="Bridal Gown">
             <img src="L6002-3.jpg" alt="Bridal Gown">
@@ -92,6 +97,7 @@
         </div>
     </section>
 
+    <!-- 我们的优势 -->
     <section id="services" class="services">
         <h2 class="section-title">Our Expertise</h2>
         <div class="grid">
@@ -110,17 +116,13 @@
         </div>
     </section>
 
+    <!-- 联系方式 -->
     <section id="contact" class="contact">
         <h2>Start Your Bridal Collection Today</h2>
-        <p style="margin-bottom: 40px; color: #aaa;">Low MOQ available for emerging brands. Contact us for a private consultation.</p>
+        <p>Low MOQ available for emerging brands. Contact us for a private consultation.</p>
         <div class="contact-btns">
-            <!-- WhatsApp 1 -->
             <a href="https://wa.me/8617551350093?text=Hi, I am interested in your bridal OEM/ODM services." target="_blank" class="btn-wa">WhatsApp 1</a>
-            
-            <!-- WhatsApp 2 -->
             <a href="https://wa.me/8613534489365?text=Hi, I am interested in your bridal OEM/ODM services." target="_blank" class="btn-wa">WhatsApp 2</a>
-            
-            <!-- 邮箱 -->
             <a href="mailto:bridal@laingarments.com?subject=Bridal Collection Inquiry" class="btn-email">Email Us Now</a>
         </div>
     </section>
