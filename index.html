@@ -19,7 +19,7 @@
         .nav-links a { color: #eee; text-decoration: none; margin-left: 30px; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s; }
         .nav-links a:hover { color: #d4af37; }
         
-        /* 首屏 Hero (注意这里：背景图路径改成了 images/L6002-1.jpg) */
+        /* 首屏 Hero (背景图路径已改为 images/L6002-1.jpg) */
         .hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('images/L6002-1.jpg') center/cover no-repeat; }
         .hero-content h1 { font-family: 'Playfair Display', serif; font-size: 56px; color: #fff; margin-bottom: 20px; letter-spacing: 2px; }
         .hero-content p { font-size: 16px; max-width: 600px; margin: 0 auto 40px; font-weight: 300; letter-spacing: 1px; color: #ddd; }
@@ -39,13 +39,16 @@
         .contact { padding: 80px 20px; text-align: center; background: #111; border-top: 1px solid #333; }
         .contact h2 { font-family: 'Playfair Display', serif; font-size: 32px; margin-bottom: 30px; color: #fff; }
         .contact-btns { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; }
-        .btn-wa { background: #25D366; color: #fff; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; }
-        .btn-email { background: #d4af37; color: #111; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; }
+        .btn-wa { background: #25D366; color: #fff; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .btn-wa:hover { background: #128C7E; }
+        .btn-email { background: #d4af37; color: #111; padding: 15px 30px; text-decoration: none; font-weight: bold; border-radius: 5px; transition: 0.3s; }
+        .btn-email:hover { background: #b8962e; }
         
         @media (max-width: 768px) {
             .hero-content h1 { font-size: 36px; }
             nav { padding: 15px 20px; }
             .nav-links { display: none; } /* 手机端先隐藏菜单 */
+            .contact-btns { flex-direction: column; align-items: center; }
         }
     </style>
 </head>
@@ -90,9 +93,16 @@
         <h2>Start Your Bridal Collection Today</h2>
         <p style="margin-bottom: 40px; color: #aaa;">Low MOQ available for emerging brands. Contact us for a private consultation.</p>
         <div class="contact-btns">
-            <!-- 注意：确认这里的 WhatsApp 号码是否正确 -->
-            <a href="https://wa.me/8613534489365?text=Hi, I am interested in your bridal OEM/ODM services." target="_blank" class="btn-wa">Chat on WhatsApp</a>
+            
+            <!-- WhatsApp 1 -->
+            <a href="https://wa.me/8617551350093?text=Hi, I am interested in your bridal OEM/ODM services." target="_blank" class="btn-wa">WhatsApp 1</a>
+            
+            <!-- WhatsApp 2 -->
+            <a href="https://wa.me/8613534489365?text=Hi, I am interested in your bridal OEM/ODM services." target="_blank" class="btn-wa">WhatsApp 2</a>
+            
+            <!-- 邮箱 -->
             <a href="mailto:bridal@laingarments.com?subject=Bridal Collection Inquiry" class="btn-email">Email Us Now</a>
+            
         </div>
     </section>
 
