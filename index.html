@@ -6,7 +6,6 @@
     <title>Luxury Bridal & Evening Wear Manufacturer | Laien Bridal</title>
     <meta name="description" content="Premium OEM/ODM manufacturer for luxury bridal gowns and evening wear. High-end craftsmanship in Guangzhou, China.">
     
-    <!-- 引入优雅的衬线字体，提升高定感 -->
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
     
     <style>
@@ -19,12 +18,18 @@
         .nav-links a { color: #eee; text-decoration: none; margin-left: 30px; font-size: 14px; text-transform: uppercase; letter-spacing: 1px; transition: color 0.3s; }
         .nav-links a:hover { color: #d4af37; }
         
-        /* 首屏 Hero (背景图路径已改为 images/L6002-1.jpg) */
-        .hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('images/L6002-1.jpg') center/cover no-repeat; }
+        /* 首屏 Hero (修复了路径，去掉了 images/) */
+        .hero { height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.8)), url('L6002-1.jpg') center/cover no-repeat; }
         .hero-content h1 { font-family: 'Playfair Display', serif; font-size: 56px; color: #fff; margin-bottom: 20px; letter-spacing: 2px; }
         .hero-content p { font-size: 16px; max-width: 600px; margin: 0 auto 40px; font-weight: 300; letter-spacing: 1px; color: #ddd; }
         .btn { display: inline-block; padding: 15px 40px; border: 1px solid #d4af37; color: #d4af37; text-decoration: none; text-transform: uppercase; letter-spacing: 2px; font-size: 14px; transition: all 0.3s; }
         .btn:hover { background: #d4af37; color: #111; }
+
+        /* 新增：作品展示区 Collections */
+        .collections { padding: 80px 20px; background: #111; text-align: center; }
+        .gallery { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; max-width: 1200px; margin: 0 auto; }
+        .gallery img { width: 100%; height: 350px; object-fit: cover; border-radius: 5px; border: 1px solid #333; transition: transform 0.3s, border-color 0.3s; }
+        .gallery img:hover { transform: scale(1.03); border-color: #d4af37; }
         
         /* 服务区块 */
         .services { padding: 100px 20px; text-align: center; background: #1a1a1a; }
@@ -47,7 +52,7 @@
         @media (max-width: 768px) {
             .hero-content h1 { font-size: 36px; }
             nav { padding: 15px 20px; }
-            .nav-links { display: none; } /* 手机端先隐藏菜单 */
+            .nav-links { display: none; }
             .contact-btns { flex-direction: column; align-items: center; }
         }
     </style>
@@ -68,6 +73,22 @@
             <h1>Crafting Your Dream Gown</h1>
             <p>Premium OEM/ODM manufacturer for luxury bridal and evening wear. From intricate lace to hand-beaded details, we bring your vision to life.</p>
             <a href="#contact" class="btn">Inquire Now</a>
+        </div>
+    </section>
+
+    <!-- 这里是你上传的图片展示区 -->
+    <section id="collections" class="collections">
+        <h2 class="section-title">Our Collections</h2>
+        <div class="gallery">
+            <!-- 这里我调用了你上传的另外几张图，如果不想要哪张，把那一行 <img> 删掉即可 -->
+            <img src="L6002-1.jpg" alt="Bridal Gown">
+            <img src="L6002-2.jpg" alt="Bridal Gown">
+            <img src="L6002-3.jpg" alt="Bridal Gown">
+            <img src="BR-001.jpg" alt="Bridal Gown">
+            <img src="BR-002.jpg" alt="Bridal Gown">
+            <img src="BR-003.jpg" alt="Bridal Gown">
+            <img src="BR-004.jpg" alt="Bridal Gown">
+            <img src="L-001.jpg" alt="Bridal Gown">
         </div>
     </section>
 
@@ -93,7 +114,6 @@
         <h2>Start Your Bridal Collection Today</h2>
         <p style="margin-bottom: 40px; color: #aaa;">Low MOQ available for emerging brands. Contact us for a private consultation.</p>
         <div class="contact-btns">
-            
             <!-- WhatsApp 1 -->
             <a href="https://wa.me/8617551350093?text=Hi, I am interested in your bridal OEM/ODM services." target="_blank" class="btn-wa">WhatsApp 1</a>
             
@@ -102,7 +122,6 @@
             
             <!-- 邮箱 -->
             <a href="mailto:bridal@laingarments.com?subject=Bridal Collection Inquiry" class="btn-email">Email Us Now</a>
-            
         </div>
     </section>
 
