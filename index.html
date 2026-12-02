@@ -12,7 +12,7 @@
     <meta property="og:url" content="https://bridal.laingarments.com/">
     <meta property="og:title" content="Luxury Bridal Gowns | Ready-to-Ship & OEM/ODM | Laien Bridal">
     <meta property="og:description" content="16 ready-to-ship wedding gowns in US & EU sizes, plus bespoke OEM/ODM manufacturing. Wholesale & retail welcome.">
-    <meta property="og:image" content="https://bridal.laingarments.com/images/L6002-1.jpg">
+    <meta property="og:image" content="https://bridal.laingarments.com/L6002-1.jpg">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#faf8f5">
     <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23faf8f5'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='44' fill='%23b8962e' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
@@ -47,8 +47,8 @@
         .hamburger { display:none; background:none; border:none; cursor:pointer; padding:8px; }
         .hamburger span { display:block; width:26px; height:2px; background:#333; margin:5px 0; transition:.3s; }
 
-        /* 相对路径背景图 */
-        .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:linear-gradient(rgba(255,255,255,.18),rgba(0,0,0,.42)), url('images/L6002-1.jpg') center/cover no-repeat; }
+        /* 图片在仓库根目录 */
+        .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:linear-gradient(rgba(255,255,255,.18),rgba(0,0,0,.42)), url('L6002-1.jpg') center/cover no-repeat; }
         .hero-content { padding:100px 20px 20px; }
         .hero-content h1 { font-family:'Playfair Display',serif; font-size:56px; color:#fff; margin-bottom:20px; letter-spacing:2px; text-shadow:2px 2px 10px rgba(0,0,0,.5); }
         .hero-content p { font-size:16px; max-width:620px; margin:0 auto 16px; color:#fff; text-shadow:1px 1px 5px rgba(0,0,0,.5); }
@@ -77,19 +77,11 @@
         .product { border:1px solid #e8e2d6; background:#faf8f5; display:none; flex-direction: column; }
         .product.show { display:flex; }
         
-        .product-img { position:relative; overflow:hidden; background:#eee9df; aspect-ratio: 3/4; }
-        .product-img img { width:100%; height:100%; object-fit:cover; object-position:top center; transition:opacity .3s; }
+        .product-img { position:relative; display:flex; gap:3px; background:#eee9df; }
+        .product-img img { width:50%; flex:1; height:340px; object-fit:cover; object-position:top center; }
+        .product-img.solo img { width:100%; height:420px; }
         .product-code { position:absolute; top:12px; left:12px; background:rgba(250,248,245,.94); color:#b8962e; font-weight:600; font-size:13px; letter-spacing:1px; padding:5px 12px; z-index: 10; }
-        
-        .img-arrow { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.7); border: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 18px; color: #333; display: flex; align-items: center; justify-content: center; transition: 0.3s; z-index: 10; opacity: 0; }
-        .product-img:hover .img-arrow { opacity: 1; }
-        .img-arrow:hover { background: #b8962e; color: #fff; }
-        .img-arrow.prev { left: 10px; }
-        .img-arrow.next { right: 10px; }
-
-        .dots { position: absolute; bottom: 12px; left: 0; width: 100%; display: flex; justify-content: center; gap: 6px; z-index: 10; }
-        .dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: 0.3s; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
-        .dot.active { background: #b8962e; transform: scale(1.2); }
+        .product-img:hover
 
         .product-body { padding:18px; display: flex; flex-direction: column; flex-grow: 1; }
         .product-body h3 { font-family:'Playfair Display',serif; font-size:18px; color:#333; margin-bottom:8px; }
@@ -175,7 +167,6 @@
     <a href="index.html" class="logo">Laien Bridal</a>
     <button class="hamburger" aria-label="Menu" id="hamburger"><span></span><span></span><span></span></button>
     <div class="nav-links" id="navLinks">
-        <a href="#collections">Collections</a>
         <a href="#stock">In Stock</a>
         <a href="#services">OEM / ODM</a>
         <a href="#about">About</a>
@@ -197,24 +188,9 @@
     </div>
 </section>
 
-<section id="collections" class="collections">
-    <h2 class="section-title">Our Collections</h2>
-    <p class="section-sub">A selection of our bridal designs. Browse all 16 in-stock styles below.</p>
-    <div class="gallery">
-        <figure><img src="images/L6002-1.jpg" alt="L6002" loading="lazy"><figcaption>L6002 · Beaded lace</figcaption></figure>
-        <figure><img src="images/L6004-1.jpg" alt="L6004" loading="lazy"><figcaption>L6004 · Off-shoulder lace</figcaption></figure>
-        <figure><img src="images/J65028-1.jpg" alt="J65028" loading="lazy"><figcaption>J65028 · Long sleeve lace</figcaption></figure>
-        <figure><img src="images/J65024-1.jpg" alt="J65024" loading="lazy"><figcaption>J65024 · Ball gown</figcaption></figure>
-        <figure><img src="images/J63030-1.jpg" alt="J63030" loading="lazy"><figcaption>J63030 · Simple satin</figcaption></figure>
-        <figure><img src="images/J65041-1.jpg" alt="J65041" loading="lazy"><figcaption>J65041 · Mermaid</figcaption></figure>
-        <figure><img src="images/J63035-1.jpg" alt="J63035" loading="lazy"><figcaption>J63035 · Off-shoulder</figcaption></figure>
-        <figure><img src="images/J65045-1.jpg" alt="J65045" loading="lazy"><figcaption>J65045 · Princess ball gown</figcaption></figure>
-    </div>
-</section>
-
 <section id="stock" class="stock">
     <h2 class="section-title">In-Stock Collection</h2>
-    <p class="section-sub">16 styles available now in US 2–20 / EU 32–50. Hover over images to see more angles.</p>
+    <p class="section-sub">16 styles available now in US 2–20 / EU 32–50. One gown per card with main and detail view. Click Inquire with the item number pre-filled.</p>
     <div class="terms">
         <div><b>Wholesale price:</b> USD 280 / piece</div>
         <div><b>Shipping:</b> door-to-door, double customs clearance included</div>
@@ -236,7 +212,7 @@
 
 <section id="about" class="about">
     <div class="about-inner">
-        <img src="images/J65025-1.jpg" alt="Hand-beaded bridal gown detail" loading="lazy">
+        <img src="J65025-1.jpg" alt="Hand-beaded bridal gown detail" loading="lazy">
         <div>
             <h3>About Laien Bridal</h3>
             <p>Laien Bridal is a wedding gown manufacturer based in Guangzhou, China, serving bridal boutiques, designers and retailers worldwide. We combine in-house pattern making, skilled handwork and flexible production to deliver consistent quality at competitive prices.</p>
@@ -324,28 +300,14 @@ const waText = code => encodeURIComponent('Hi, I am interested in style ' + code
 
 const productsEl = document.getElementById('products');
 productsEl.innerHTML = STYLES.map(s => {
-  let dotsHtml = '';
-  if (s.imgs > 1) {
-    for (let i = 1; i <= s.imgs; i++) {
-      dotsHtml += `<span class="dot ${i===1?'active':''}" data-index="${i}"></span>`;
-    }
-  }
-  
-  let arrowsHtml = '';
-  if (s.imgs > 1) {
-    arrowsHtml = `
-      <button class="img-arrow prev" data-dir="-1">&#10094;</button>
-      <button class="img-arrow next" data-dir="1">&#10095;</button>
-    `;
-  }
-
+  const imgs = s.imgs > 1
+    ? `<img src="${s.code}-1.jpg" alt="${s.name}" loading="lazy"><img src="${s.code}-2.jpg" alt="${s.name} detail" loading="lazy">`
+    : `<img src="${s.code}-1.jpg" alt="${s.name}" loading="lazy">`;
   return `
   <article class="product show" data-series="${s.series}">
-    <div class="product-img">
+    <div class="product-img ${s.imgs > 1 ? '' : 'solo'}">
       <span class="product-code">${s.code}</span>
-      <img src="images/${s.code}-1.jpg" alt="${s.name}" loading="lazy" id="img-${s.code}" data-current="1" data-max="${s.imgs}" data-code="${s.code}">
-      ${arrowsHtml}
-      <div class="dots" id="dots-${s.code}">${dotsHtml}</div>
+      ${imgs}
     </div>
     <div class="product-body">
       <h3>${s.name}</h3>
@@ -370,44 +332,6 @@ document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click'
     p.classList.toggle('show', f === 'all' || p.dataset.series === f);
   });
 }));
-
-function updateImage(img, dotsContainer, index) {
-    const code = img.dataset.code;
-    img.src = `images/${code}-${index}.jpg`;
-    img.dataset.current = index;
-    
-    if (dotsContainer) {
-        dotsContainer.querySelectorAll('.dot').forEach((dot, i) => {
-            dot.classList.toggle('active', i === index - 1);
-        });
-    }
-}
-
-productsEl.addEventListener('click', e => {
-  if (e.target.classList.contains('img-arrow')) {
-    const card = e.target.closest('.product-img');
-    const img = card.querySelector('img');
-    const dotsContainer = card.querySelector('.dots');
-    let current = parseInt(img.dataset.current);
-    let max = parseInt(img.dataset.max);
-    let dir = parseInt(e.target.dataset.dir);
-
-    current += dir;
-    if (current < 1) current = max;
-    if (current > max) current = 1;
-
-    updateImage(img, dotsContainer, current);
-  }
-
-  if (e.target.classList.contains('dot')) {
-    const card = e.target.closest('.product-img');
-    const img = card.querySelector('img');
-    const dotsContainer = card.querySelector('.dots');
-    let index = parseInt(e.target.dataset.index);
-
-    updateImage(img, dotsContainer, index);
-  }
-});
 
 document.getElementById('hamburger').addEventListener('click', () => {
   document.getElementById('navLinks').classList.toggle('open');
