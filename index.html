@@ -233,7 +233,7 @@
     <div class="faq-list">
         <div class="faq-item"><button class="faq-q">Do you have gowns in stock?</button><div class="faq-a">Yes. 16 styles are ready to ship in standard US 2–20 / EU 32–50 sizes. See the In-Stock Collection above and send us the item number.</div></div>
         <div class="faq-item"><button class="faq-q">What is your minimum order quantity?</button><div class="faq-a">We offer low MOQ for emerging brands. Please contact us with the style and quantity you need and we will confirm the best option.</div></div>
-        <div class="faq-item"><button class="faq-q">Can you make custom sizes or colors?</button><div class="faq-a">Yes. In-stock styles support color customization, and OEM/ODM orders can be made to your measurements, fabric choice and private label tags.</div></div>
+        <div class="faq-item"><button class="faq-q">Can you make custom sizes or colors?</button><div class="faq-a">Yes. In-stock styles support color customization, and OEM/ODM orders can be made to your measurements, fabric choice and private label tags. Style SU01 is made of premium satin and can be produced in any color you choose.</div></div>
         <div class="faq-item"><button class="faq-q">What is the wholesale price?</button><div class="faq-a">All in-stock styles are USD 280 per piece. Contact us for volume discounts and shipping quotes.</div></div>
         <div class="faq-item"><button class="faq-q">Do you ship to my country?</button><div class="faq-a">Yes. We offer door-to-door freight with double customs clearance. Tell us your destination country and we will confirm the route and cost.</div></div>
         <div class="faq-item"><button class="faq-q">Are duties and taxes included?</button><div class="faq-a">It depends on the destination country. Some routes are tax-included and others are not. Please contact us before ordering so we can confirm the exact landed cost for your country.</div></div>
@@ -275,6 +275,7 @@
 
 <script>
 const STYLES = [
+  {code:'SU01', name:'Premium Satin Ball Gown - Custom Color', tags:'Premium Satin / Custom Color / Ball Gown', series:'ballgown', imgs:1},
   {code:'J63010', name:'Off-Shoulder Lace A-Line Gown', tags:'Off-Shoulder / Lace Applique / A-Line', series:'offshoulder', imgs:2},
   {code:'L6004',  name:'Off-Shoulder Lace Chapel Gown', tags:'Off-Shoulder / Lace Applique / Chapel Train', series:'offshoulder', imgs:4},
   {code:'J63035', name:'Off-Shoulder Long Sleeve Gown', tags:'Off-Shoulder / Long Sleeve / Soft Tulle', series:'offshoulder', imgs:3},
@@ -312,6 +313,7 @@ productsEl.innerHTML = STYLES.map(s => {
     <div class="product-body">
       <h3>${s.name}</h3>
       <div class="tags">${s.tags}</div>
+      ${s.code === 'SU01' ? '<div class="size">Custom colors available</div>' : ''}
       <div class="size">In stock · US 2–20 / EU 32–50</div>
       <div class="price">$280 <small>/ piece wholesale</small></div>
       <div class="act">
