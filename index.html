@@ -71,24 +71,43 @@
         .filters { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-bottom:36px; }
         .filter { padding:9px 20px; border:1px solid #d8d2c4; background:transparent; color:#555; font-family:inherit; font-size:12px; text-transform:uppercase; letter-spacing:1px; cursor:pointer; transition:.3s; }
         .filter:hover, .filter.active { background:#b8962e; border-color:#b8962e; color:#fff; }
-        .products { display:grid; grid-template-columns:repeat(auto-fill,minmax(250px,1fr)); gap:24px; max-width:1200px; margin:0 auto; }
-        .product { border:1px solid #e8e2d6; background:#faf8f5; display:none; }
-        .product.show { display:block; }
-        .product-img { position:relative; overflow:hidden; background:#eee9df; }
-        .product-img img { width:100%; height:350px; object-fit:cover; object-position:top center; transition:opacity .3s; }
-        .product-code { position:absolute; top:12px; left:12px; background:rgba(250,248,245,.94); color:#b8962e; font-weight:600; font-size:13px; letter-spacing:1px; padding:5px 12px; }
-        .product-body { padding:18px; }
+        
+        /* 核心修改：产品网格布局 */
+        .products { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:24px; max-width:1200px; margin:0 auto; }
+        .product { border:1px solid #e8e2d6; background:#faf8f5; display:none; flex-direction: column; }
+        .product.show { display:flex; }
+        
+        /* 核心修改：图片区域和轮播图样式 */
+        .product-img { position:relative; overflow:hidden; background:#eee9df; aspect-ratio: 3/4; }
+        .product-img img { width:100%; height:100%; object-fit:cover; object-position:top center; transition:opacity .3s; }
+        .product-code { position:absolute; top:12px; left:12px; background:rgba(250,248,245,.94); color:#b8962e; font-weight:600; font-size:13px; letter-spacing:1px; padding:5px 12px; z-index: 10; }
+        
+        /* 左右切换箭头 */
+        .img-arrow { position: absolute; top: 50%; transform: translateY(-50%); background: rgba(255,255,255,0.7); border: none; width: 36px; height: 36px; border-radius: 50%; cursor: pointer; font-size: 18px; color: #333; display: flex; align-items: center; justify-content: center; transition: 0.3s; z-index: 10; opacity: 0; }
+        .product-img:hover .img-arrow { opacity: 1; }
+        .img-arrow:hover { background: #b8962e; color: #fff; }
+        .img-arrow.prev { left: 10px; }
+        .img-arrow.next { right: 10px; }
+
+        /* 底部小圆点 */
+        .dots { position: absolute; bottom: 12px; left: 0; width: 100%; display: flex; justify-content: center; gap: 6px; z-index: 10; }
+        .dot { width: 8px; height: 8px; border-radius: 50%; background: rgba(255,255,255,0.5); cursor: pointer; transition: 0.3s; box-shadow: 0 1px 3px rgba(0,0,0,0.3); }
+        .dot.active { background: #b8962e; transform: scale(1.2); }
+
+        .product-body { padding:18px; display: flex; flex-direction: column; flex-grow: 1; }
         .product-body h3 { font-family:'Playfair Display',serif; font-size:18px; color:#333; margin-bottom:8px; }
         .product-body .tags { font-size:11px; color:#b8962e; letter-spacing:.5px; margin-bottom:10px; }
         .product-body .size { font-size:11px; color:#888; margin-bottom:10px; }
-        .product-body .price { font-family:'Playfair Display',serif; font-size:21px; color:#b8962e; margin-bottom:14px; }
+        .product-body .price { font-family:'Playfair Display',serif; font-size:21px; color:#b8962e; margin-bottom:14px; margin-top: auto; }
         .product-body .price small { font-family:'Montserrat',sans-serif; font-size:11px; color:#888; }
+        
         .terms { max-width:1200px; margin:0 auto 30px; background:#faf8f5; border:1px solid #e8e2d6; padding:18px 24px; display:flex; flex-wrap:wrap; gap:14px 40px; justify-content:center; }
         .terms div { font-size:13px; color:#555; }
         .terms b { color:#b8962e; }
         .terms em { font-style:normal; color:#a32d2d; }
+        
         .product-body .act { display:flex; gap:8px; }
-        .btn-sm { flex:1; text-align:center; padding:10px 8px; font-size:11px; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border:1px solid #b8962e; color:#b8962e; background:transparent; cursor:pointer; transition:.3s; font-family:inherit; }
+        .btn-sm { flex:1; text-align:center; padding:12px 8px; font-size:12px; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border:1px solid #b8962e; color:#b8962e; background:transparent; cursor:pointer; transition:.3s; font-family:inherit; font-weight: 600; }
         .btn-sm:hover { background:#b8962e; color:#fff; }
         .btn-sm.fill { background:#b8962e; color:#fff; }
         .btn-sm.fill:hover { background:#9a7b22; }
@@ -198,7 +217,7 @@
 
 <section id="stock" class="stock">
     <h2 class="section-title">In-Stock Collection</h2>
-    <p class="section-sub">16 styles available now in US 2–20 / EU 32–50. Click a style to inquire with the item number pre-filled.</p>
+    <p class="section-sub">16 styles available now in US 2–20 / EU 32–50. Hover over images to see more angles.</p>
     <div class="terms">
         <div><b>Wholesale price:</b> USD 280 / piece</div>
         <div><b>Shipping:</b> door-to-door, double customs clearance included</div>
@@ -306,12 +325,31 @@ const FILTERS = [
 ];
 const waText = code => encodeURIComponent('Hi, I am interested in style ' + code + ' at USD 280/piece. Please confirm stock, sizes and whether duties are included for my country.');
 
+// 核心修改：生成产品卡片（包含悬浮箭头和底部圆点）
 const productsEl = document.getElementById('products');
-productsEl.innerHTML = STYLES.map(s => `
+productsEl.innerHTML = STYLES.map(s => {
+  let dotsHtml = '';
+  if (s.imgs > 1) {
+    for (let i = 1; i <= s.imgs; i++) {
+      dotsHtml += `<span class="dot ${i===1?'active':''}" data-index="${i}"></span>`;
+    }
+  }
+  
+  let arrowsHtml = '';
+  if (s.imgs > 1) {
+    arrowsHtml = `
+      <button class="img-arrow prev" data-dir="-1">&#10094;</button>
+      <button class="img-arrow next" data-dir="1">&#10095;</button>
+    `;
+  }
+
+  return `
   <article class="product show" data-series="${s.series}">
     <div class="product-img">
       <span class="product-code">${s.code}</span>
-      <img src="images/${s.code}-1.jpg" alt="${s.name}" loading="lazy" data-code="${s.code}" data-n="1">
+      <img src="images/${s.code}-1.jpg" alt="${s.name}" loading="lazy" id="img-${s.code}" data-current="1" data-max="${s.imgs}" data-code="${s.code}">
+      ${arrowsHtml}
+      <div class="dots" id="dots-${s.code}">${dotsHtml}</div>
     </div>
     <div class="product-body">
       <h3>${s.name}</h3>
@@ -319,12 +357,11 @@ productsEl.innerHTML = STYLES.map(s => `
       <div class="size">In stock · US 2–20 / EU 32–50</div>
       <div class="price">$280 <small>/ piece wholesale</small></div>
       <div class="act">
-        <button class="btn-sm" data-prev="${s.code}">Prev</button>
-        <button class="btn-sm" data-next="${s.code}">Next</button>
         <a class="btn-sm fill" href="https://wa.me/8617551350093?text=${waText(s.code)}" target="_blank" rel="noopener">Inquire</a>
       </div>
     </div>
-  </article>`).join('');
+  </article>`;
+}).join('');
 
 document.getElementById('filters').innerHTML = FILTERS.map((f,i) =>
   `<button class="filter ${i===0?'active':''}" data-filter="${f[0]}">${f[1]}</button>`).join('');
@@ -338,17 +375,47 @@ document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click'
   });
 }));
 
+// 切换图片的核心逻辑
+function updateImage(img, dotsContainer, index) {
+    const code = img.dataset.code;
+    img.src = `images/${code}-${index}.jpg`;
+    img.dataset.current = index;
+    
+    // 更新小圆点状态
+    if (dotsContainer) {
+        dotsContainer.querySelectorAll('.dot').forEach((dot, i) => {
+            dot.classList.toggle('active', i === index - 1);
+        });
+    }
+}
+
+// 事件委托：监听所有点击（包括左右箭头和圆点）
 productsEl.addEventListener('click', e => {
-  const dir = e.target.dataset.prev !== undefined ? -1 : (e.target.dataset.next !== undefined ? 1 : 0);
-  if (!dir) return;
-  const code = e.target.dataset.prev || e.target.dataset.next;
-  const s = STYLES.find(x => x.code === code);
-  const img = productsEl.querySelector(`img[data-code="${code}"]`);
-  let n = parseInt(img.dataset.n, 10) + dir;
-  if (n < 1) n = s.imgs;
-  if (n > s.imgs) n = 1;
-  img.dataset.n = n;
-  img.src = `images/${code}-${n}.jpg`;
+  // 点击左右箭头
+  if (e.target.classList.contains('img-arrow')) {
+    const card = e.target.closest('.product-img');
+    const img = card.querySelector('img');
+    const dotsContainer = card.querySelector('.dots');
+    let current = parseInt(img.dataset.current);
+    let max = parseInt(img.dataset.max);
+    let dir = parseInt(e.target.dataset.dir);
+
+    current += dir;
+    if (current < 1) current = max;
+    if (current > max) current = 1;
+
+    updateImage(img, dotsContainer, current);
+  }
+
+  // 点击底部小圆点
+  if (e.target.classList.contains('dot')) {
+    const card = e.target.closest('.product-img');
+    const img = card.querySelector('img');
+    const dotsContainer = card.querySelector('.dots');
+    let index = parseInt(e.target.dataset.index);
+
+    updateImage(img, dotsContainer, index);
+  }
 });
 
 document.getElementById('hamburger').addEventListener('click', () => {
