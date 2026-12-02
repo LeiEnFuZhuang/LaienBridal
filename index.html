@@ -47,7 +47,8 @@
         .hamburger { display:none; background:none; border:none; cursor:pointer; padding:8px; }
         .hamburger span { display:block; width:26px; height:2px; background:#333; margin:5px 0; transition:.3s; }
 
-        .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:linear-gradient(rgba(255,255,255,.18),rgba(0,0,0,.42)), url('images/L6002-1.jpg') center/cover no-repeat; }
+        /* 首屏背景图改为绝对路径 */
+        .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:linear-gradient(rgba(255,255,255,.18),rgba(0,0,0,.42)), url('/images/L6002-1.jpg') center/cover no-repeat; }
         .hero-content { padding:100px 20px 20px; }
         .hero-content h1 { font-family:'Playfair Display',serif; font-size:56px; color:#fff; margin-bottom:20px; letter-spacing:2px; text-shadow:2px 2px 10px rgba(0,0,0,.5); }
         .hero-content p { font-size:16px; max-width:620px; margin:0 auto 16px; color:#fff; text-shadow:1px 1px 5px rgba(0,0,0,.5); }
@@ -62,22 +63,20 @@
         .section-sub { text-align:center; color:#777; font-size:14px; max-width:640px; margin:0 auto 44px; }
         .collections { padding:90px 20px; background:#faf8f5; }
         .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; max-width:1200px; margin:0 auto; }
-        .gallery figure { position:relative; overflow:hidden; }
+        .gallery figure { position:relative; overflow:hidden; background:#eee9df; }
         .gallery img { width:100%; height:360px; object-fit:cover; transition:transform .4s; }
         .gallery figure:hover img { transform:scale(1.04); }
-        .gallery figcaption { padding:10px 4px; font-size:12px; color:#777; letter-spacing:1px; }
+        .gallery figcaption { padding:10px 4px; font-size:12px; color:#777; letter-spacing:1px; background:#faf8f5; }
 
         .stock { padding:90px 20px; background:#fff; }
         .filters { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-bottom:36px; }
         .filter { padding:9px 20px; border:1px solid #d8d2c4; background:transparent; color:#555; font-family:inherit; font-size:12px; text-transform:uppercase; letter-spacing:1px; cursor:pointer; transition:.3s; }
         .filter:hover, .filter.active { background:#b8962e; border-color:#b8962e; color:#fff; }
         
-        /* 核心修改：产品网格布局 */
         .products { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:24px; max-width:1200px; margin:0 auto; }
         .product { border:1px solid #e8e2d6; background:#faf8f5; display:none; flex-direction: column; }
         .product.show { display:flex; }
         
-        /* 核心修改：图片区域和轮播图样式 */
         .product-img { position:relative; overflow:hidden; background:#eee9df; aspect-ratio: 3/4; }
         .product-img img { width:100%; height:100%; object-fit:cover; object-position:top center; transition:opacity .3s; }
         .product-code { position:absolute; top:12px; left:12px; background:rgba(250,248,245,.94); color:#b8962e; font-weight:600; font-size:13px; letter-spacing:1px; padding:5px 12px; z-index: 10; }
@@ -121,7 +120,7 @@
 
         .about { padding:90px 20px; background:#fff; }
         .about-inner { max-width:1000px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
-        .about img { width:100%; height:420px; object-fit:cover; }
+        .about img { width:100%; height:420px; object-fit:cover; background:#eee9df; }
         .about h3 { font-family:'Playfair Display',serif; font-size:26px; color:#b8962e; margin-bottom:18px; }
         .about p { color:#666; font-size:14px; margin-bottom:14px; }
         .stats { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:24px; }
@@ -204,14 +203,15 @@
     <h2 class="section-title">Our Collections</h2>
     <p class="section-sub">A selection of our bridal designs. Browse all 16 in-stock styles below.</p>
     <div class="gallery">
-        <figure><img src="images/L6002-1.jpg" alt="L6002 sweetheart beaded lace wedding gown" loading="lazy"><figcaption>L6002 · Beaded lace</figcaption></figure>
-        <figure><img src="images/L6004-1.jpg" alt="L6004 off-shoulder lace chapel train wedding gown" loading="lazy"><figcaption>L6004 · Off-shoulder lace</figcaption></figure>
-        <figure><img src="images/J65028-1.jpg" alt="J65028 long sleeve lace backless wedding gown" loading="lazy"><figcaption>J65028 · Long sleeve lace</figcaption></figure>
-        <figure><img src="images/J65024-1.jpg" alt="J65024 strapless lace ball gown" loading="lazy"><figcaption>J65024 · Ball gown</figcaption></figure>
-        <figure><img src="images/J63030-1.jpg" alt="J63030 simple satin chapel train wedding gown" loading="lazy"><figcaption>J63030 · Simple satin</figcaption></figure>
-        <figure><img src="images/J65041-1.jpg" alt="J65041 deep V lace mermaid wedding gown" loading="lazy"><figcaption>J65041 · Mermaid</figcaption></figure>
-        <figure><img src="images/J63035-1.jpg" alt="J63035 off-shoulder long sleeve wedding gown" loading="lazy"><figcaption>J63035 · Off-shoulder</figcaption></figure>
-        <figure><img src="images/J65045-1.jpg" alt="J65045 strapless lace ball gown" loading="lazy"><figcaption>J65045 · Princess ball gown</figcaption></figure>
+        <!-- 增加了 onerror 隐藏破图图标，并在路径加了 / 和版本号 -->
+        <figure><img src="/images/L6002-1.jpg?v=1" onerror="this.style.display='none'" alt="L6002 sweetheart beaded lace wedding gown" loading="lazy"><figcaption>L6002 · Beaded lace</figcaption></figure>
+        <figure><img src="/images/L6004-1.jpg?v=1" onerror="this.style.display='none'" alt="L6004 off-shoulder lace chapel train wedding gown" loading="lazy"><figcaption>L6004 · Off-shoulder lace</figcaption></figure>
+        <figure><img src="/images/J65028-1.jpg?v=1" onerror="this.style.display='none'" alt="J65028 long sleeve lace backless wedding gown" loading="lazy"><figcaption>J65028 · Long sleeve lace</figcaption></figure>
+        <figure><img src="/images/J65024-1.jpg?v=1" onerror="this.style.display='none'" alt="J65024 strapless lace ball gown" loading="lazy"><figcaption>J65024 · Ball gown</figcaption></figure>
+        <figure><img src="/images/J63030-1.jpg?v=1" onerror="this.style.display='none'" alt="J63030 simple satin chapel train wedding gown" loading="lazy"><figcaption>J63030 · Simple satin</figcaption></figure>
+        <figure><img src="/images/J65041-1.jpg?v=1" onerror="this.style.display='none'" alt="J65041 deep V lace mermaid wedding gown" loading="lazy"><figcaption>J65041 · Mermaid</figcaption></figure>
+        <figure><img src="/images/J63035-1.jpg?v=1" onerror="this.style.display='none'" alt="J63035 off-shoulder long sleeve wedding gown" loading="lazy"><figcaption>J63035 · Off-shoulder</figcaption></figure>
+        <figure><img src="/images/J65045-1.jpg?v=1" onerror="this.style.display='none'" alt="J65045 strapless lace ball gown" loading="lazy"><figcaption>J65045 · Princess ball gown</figcaption></figure>
     </div>
 </section>
 
@@ -239,7 +239,7 @@
 
 <section id="about" class="about">
     <div class="about-inner">
-        <img src="images/J65025-1.jpg" alt="Hand-beaded bridal gown detail" loading="lazy">
+        <img src="/images/J65025-1.jpg?v=1" onerror="this.style.display='none'" alt="Hand-beaded bridal gown detail" loading="lazy">
         <div>
             <h3>About Laien Bridal</h3>
             <p>Laien Bridal is a wedding gown manufacturer based in Guangzhou, China, serving bridal boutiques, designers and retailers worldwide. We combine in-house pattern making, skilled handwork and flexible production to deliver consistent quality at competitive prices.</p>
@@ -325,7 +325,6 @@ const FILTERS = [
 ];
 const waText = code => encodeURIComponent('Hi, I am interested in style ' + code + ' at USD 280/piece. Please confirm stock, sizes and whether duties are included for my country.');
 
-// 核心修改：生成产品卡片（包含悬浮箭头和底部圆点）
 const productsEl = document.getElementById('products');
 productsEl.innerHTML = STYLES.map(s => {
   let dotsHtml = '';
@@ -347,7 +346,8 @@ productsEl.innerHTML = STYLES.map(s => {
   <article class="product show" data-series="${s.series}">
     <div class="product-img">
       <span class="product-code">${s.code}</span>
-      <img src="images/${s.code}-1.jpg" alt="${s.name}" loading="lazy" id="img-${s.code}" data-current="1" data-max="${s.imgs}" data-code="${s.code}">
+      <!-- 路径加了 / 和版本号，并增加 onerror 属性 -->
+      <img src="/images/${s.code}-1.jpg?v=1" onerror="this.style.display='none'" alt="${s.name}" loading="lazy" id="img-${s.code}" data-current="1" data-max="${s.imgs}" data-code="${s.code}">
       ${arrowsHtml}
       <div class="dots" id="dots-${s.code}">${dotsHtml}</div>
     </div>
@@ -375,13 +375,13 @@ document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click'
   });
 }));
 
-// 切换图片的核心逻辑
 function updateImage(img, dotsContainer, index) {
     const code = img.dataset.code;
-    img.src = `images/${code}-${index}.jpg`;
+    // 动态加载时也加上绝对路径和版本号
+    img.src = `/images/${code}-${index}.jpg?v=1`;
+    img.style.display = 'block'; // 翻页时恢复显示
     img.dataset.current = index;
     
-    // 更新小圆点状态
     if (dotsContainer) {
         dotsContainer.querySelectorAll('.dot').forEach((dot, i) => {
             dot.classList.toggle('active', i === index - 1);
@@ -389,9 +389,7 @@ function updateImage(img, dotsContainer, index) {
     }
 }
 
-// 事件委托：监听所有点击（包括左右箭头和圆点）
 productsEl.addEventListener('click', e => {
-  // 点击左右箭头
   if (e.target.classList.contains('img-arrow')) {
     const card = e.target.closest('.product-img');
     const img = card.querySelector('img');
@@ -407,7 +405,6 @@ productsEl.addEventListener('click', e => {
     updateImage(img, dotsContainer, current);
   }
 
-  // 点击底部小圆点
   if (e.target.classList.contains('dot')) {
     const card = e.target.closest('.product-img');
     const img = card.querySelector('img');
