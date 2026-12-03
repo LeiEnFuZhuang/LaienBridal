@@ -14,10 +14,10 @@
     <meta property="og:description" content="16 ready-to-ship wedding gowns in US & EU sizes, plus bespoke OEM/ODM manufacturing. Wholesale & retail welcome.">
     <meta property="og:image" content="https://bridal.laingarments.com/L6002-1.jpg">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="theme-color" content="#faf8f5">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23faf8f5'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='44' fill='%23b8962e' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
+    <meta name="theme-color" content="#f7f6f3">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23f7f6f3'/%3E%3Ctext x='32' y='46' font-family='Georgia,serif' font-size='44' fill='%23c8a97e' text-anchor='middle'%3EL%3C/text%3E%3C/svg%3E">
 
-    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Montserrat:wght@300;400;600&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -31,169 +31,192 @@
     </script>
 
     <style>
+        /* 欧美柔和色调变量 */
+        :root {
+            --bg-main: #f7f6f3;      /* 高级燕麦灰/米白 */
+            --bg-card: #ffffff;
+            --text-dark: #2c2c2c;    /* 非死黑，深灰 */
+            --text-mid: #6b6b6b;     /* 中灰 */
+            --text-light: #999999;   /* 浅灰 */
+            --accent-gold: #c8a97e;  /* 柔和香槟金 */
+            --accent-gold-hover: #b3956d;
+            --border-light: #ebe9e4;
+            --shadow-soft: 0 10px 30px rgba(0,0,0,0.04); /* 柔和弥散阴影 */
+        }
+
         * { margin:0; padding:0; box-sizing:border-box; }
         html { scroll-behavior:smooth; }
-        body { font-family:'Montserrat',sans-serif; background:#faf8f5; color:#333; line-height:1.6; }
+        body { font-family:'Montserrat',sans-serif; background:var(--bg-main); color:var(--text-dark); line-height:1.7; -webkit-font-smoothing: antialiased; }
         section[id] { scroll-margin-top:80px; }
         img { display:block; max-width:100%; }
 
-        nav { display:flex; justify-content:space-between; align-items:center; padding:18px 50px; background:rgba(250,248,245,.97); position:fixed; width:100%; top:0; z-index:100; border-bottom:1px solid #e0dcd3; }
-        .logo { font-family:'Playfair Display',serif; font-size:24px; font-weight:700; letter-spacing:2px; color:#b8962e; text-decoration:none; text-transform:uppercase; }
+        /* 导航栏：毛玻璃效果 */
+        nav { display:flex; justify-content:space-between; align-items:center; padding:20px 50px; background:rgba(247,246,243,0.85); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); position:fixed; width:100%; top:0; z-index:100; border-bottom:1px solid var(--border-light); }
+        .logo { font-family:'Playfair Display',serif; font-size:26px; font-weight:600; letter-spacing:2px; color:var(--accent-gold); text-decoration:none; text-transform:uppercase; }
         .nav-links { display:flex; align-items:center; }
-        .nav-links a { color:#333; text-decoration:none; margin-left:26px; font-size:13px; text-transform:uppercase; letter-spacing:1px; transition:color .3s; }
-        .nav-links a:hover, .nav-links a.active { color:#b8962e; }
-        .nav-cta { margin-left:26px; padding:10px 22px; background:#b8962e; color:#fff !important; text-decoration:none; font-size:12px; text-transform:uppercase; letter-spacing:1px; }
-        .nav-cta:hover { background:#9a7b22; }
+        .nav-links a { color:var(--text-mid); text-decoration:none; margin-left:30px; font-size:12px; text-transform:uppercase; letter-spacing:1.5px; font-weight:500; transition:color .3s; }
+        .nav-links a:hover, .nav-links a.active { color:var(--accent-gold); }
+        .nav-cta { margin-left:30px; padding:10px 24px; background:var(--text-dark); color:#fff !important; text-decoration:none; font-size:11px; letter-spacing:1.5px; border-radius:30px; transition:all .3s; }
+        .nav-cta:hover { background:var(--accent-gold); transform: translateY(-2px); }
         .hamburger { display:none; background:none; border:none; cursor:pointer; padding:8px; }
-        .hamburger span { display:block; width:26px; height:2px; background:#333; margin:5px 0; transition:.3s; }
+        .hamburger span { display:block; width:26px; height:2px; background:var(--text-dark); margin:5px 0; transition:.3s; }
 
-        /* 首屏背景图 */
-        .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:linear-gradient(rgba(255,255,255,.18),rgba(0,0,0,.42)), url('L6002-1.jpg') center/cover no-repeat; }
-        .hero-content { padding:100px 20px 20px; display: flex; flex-direction: column; align-items: center; }
-        .hero-content h1 { font-family:'Playfair Display',serif; font-size:56px; color:#fff; margin-bottom:20px; letter-spacing:2px; text-shadow:2px 2px 10px rgba(0,0,0,.5); }
-        .hero-content p { font-size:16px; max-width:620px; margin:0 auto 16px; color:#fff; text-shadow:1px 1px 5px rgba(0,0,0,.5); }
-        .hero-badge { display:inline-block; border:1px solid rgba(255,255,255,.8); color:#fff; padding:6px 18px; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:20px; }
+        /* 首屏：加入柔和香槟色遮罩，让图片不那么刺眼 */
+        .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:linear-gradient(rgba(44,40,35,.4), rgba(44,40,35,.6)), url('L6002-1.jpg') center/cover no-repeat; }
+        .hero-content { padding:120px 20px 40px; display: flex; flex-direction: column; align-items: center; }
+        .hero-content h1 { font-family:'Playfair Display',serif; font-size:60px; color:#fff; margin-bottom:20px; letter-spacing:1.5px; font-weight:600; text-shadow:0 4px 20px rgba(0,0,0,.3); }
+        .hero-content p { font-size:16px; max-width:620px; margin:0 auto 24px; color:rgba(255,255,255,0.9); text-shadow:0 2px 10px rgba(0,0,0,.3); font-weight:300; letter-spacing:0.5px;}
+        .hero-badge { display:inline-block; border:1px solid rgba(255,255,255,.6); color:#fff; padding:8px 20px; font-size:11px; letter-spacing:2px; text-transform:uppercase; margin-bottom:24px; border-radius:30px; backdrop-filter: blur(4px); }
         
-        /* 婚纱站专属物流横幅 */
+        /* 放大加粗、强调全球发货的物流横幅：调整为柔和的高级感 */
         .logistics-banner {
             display: inline-flex;
             align-items: center;
             justify-content: center;
-            gap: 24px;
-            background: rgba(20, 20, 20, 0.6); /* 更深的底色，凸显婚纱的高级感 */
-            border: 2px solid #d4af37; /* 金色边框 */
-            border-radius: 8px;
-            padding: 12px 28px;
-            margin: 0 auto 30px;
-            font-size: 16px;
+            gap: 28px;
+            background: rgba(255, 255, 255, 0.15); /* 极淡的毛玻璃 */
+            border: 1.5px solid var(--accent-gold); 
+            border-radius: 12px;
+            padding: 20px 40px;
+            margin: 0 auto 35px;
+            font-size: 20px; /* 保持大字体 */
             color: #fff;
-            font-weight: 600;
-            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+            font-weight: 500;
+            text-shadow: 0 2px 5px rgba(0,0,0,0.3);
             flex-wrap: wrap;
-            backdrop-filter: blur(4px);
+            backdrop-filter: blur(8px);
+            -webkit-backdrop-filter: blur(8px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
         }
         .logistics-item {
             display: flex;
             align-items: center;
-            gap: 8px;
+            gap: 10px;
         }
         .logistics-item span {
-            color: #f7e3a1; /* 淡金色文字 */
+            color: #fff;
+            font-family: 'Playfair Display', serif;
+            font-weight: 600;
+            letter-spacing: 0.5px;
         }
 
         .hero-btns { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-top:20px; }
-        .btn { display:inline-block; padding:15px 38px; border:1px solid #fff; color:#fff; background:rgba(0,0,0,.2); text-decoration:none; text-transform:uppercase; letter-spacing:2px; font-size:13px; transition:.3s; }
-        .btn:hover { background:#fff; color:#333; }
-        .btn-gold { background:#b8962e; border-color:#b8962e; }
-        .btn-gold:hover { background:#9a7b22; border-color:#9a7b22; color:#fff; }
+        .btn { display:inline-block; padding:16px 40px; border:1px solid #fff; color:#fff; background:transparent; text-decoration:none; text-transform:uppercase; letter-spacing:2px; font-size:12px; font-weight: 500; border-radius: 30px; transition:.3s; }
+        .btn:hover { background:#fff; color:var(--text-dark); box-shadow:0 4px 15px rgba(0,0,0,0.1); }
+        .btn-gold { background:var(--accent-gold); border-color:var(--accent-gold); color:#fff; }
+        .btn-gold:hover { background:var(--accent-gold-hover); border-color:var(--accent-gold-hover); color:#fff; box-shadow:0 6px 20px rgba(200,169,126,0.4); }
 
-        .section-title { font-family:'Playfair Display',serif; font-size:36px; color:#b8962e; margin-bottom:12px; text-align:center; }
-        .section-sub { text-align:center; color:#777; font-size:14px; max-width:640px; margin:0 auto 44px; }
-        .collections { padding:90px 20px; background:#faf8f5; }
-        .gallery { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:18px; max-width:1200px; margin:0 auto; }
-        .gallery figure { position:relative; overflow:hidden; background:#eee9df; }
-        .gallery img { width:100%; height:360px; object-fit:cover; transition:transform .4s; }
-        .gallery figure:hover img { transform:scale(1.04); }
-        .gallery figcaption { padding:10px 4px; font-size:12px; color:#777; letter-spacing:1px; background:#faf8f5; }
-
-        .stock { padding:90px 20px; background:#fff; }
-        .filters { display:flex; flex-wrap:wrap; justify-content:center; gap:10px; margin-bottom:36px; }
-        .filter { padding:9px 20px; border:1px solid #d8d2c4; background:transparent; color:#555; font-family:inherit; font-size:12px; text-transform:uppercase; letter-spacing:1px; cursor:pointer; transition:.3s; }
-        .filter:hover, .filter.active { background:#b8962e; border-color:#b8962e; color:#fff; }
+        .section-title { font-family:'Playfair Display',serif; font-size:38px; color:var(--text-dark); margin-bottom:15px; text-align:center; font-weight: 600; }
+        .section-sub { text-align:center; color:var(--text-mid); font-size:14px; max-width:640px; margin:0 auto 50px; font-weight: 300; }
         
-        .products { display:grid; grid-template-columns:repeat(auto-fill,minmax(280px,1fr)); gap:24px; max-width:1200px; margin:0 auto; }
-        .product { border:1px solid #e8e2d6; background:#faf8f5; display:none; flex-direction: column; }
+        /* 现货区：改为白底，与整体背景区分 */
+        .stock { padding:100px 20px; background:var(--bg-card); }
+        .filters { display:flex; flex-wrap:wrap; justify-content:center; gap:12px; margin-bottom:40px; }
+        .filter { padding:10px 24px; border:1px solid var(--border-light); background:transparent; color:var(--text-mid); font-family:inherit; font-size:12px; text-transform:uppercase; letter-spacing:1px; cursor:pointer; transition:.3s; border-radius:30px; }
+        .filter:hover, .filter.active { background:var(--accent-gold); border-color:var(--accent-gold); color:#fff; }
+        
+        .products { display:grid; grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); gap:30px; max-width:1200px; margin:0 auto; }
+        .product { border:none; background:var(--bg-main); display:none; flex-direction: column; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow-soft); transition: transform 0.3s, box-shadow 0.3s;}
+        .product:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0,0,0,0.08); }
         .product.show { display:flex; }
         
-        .product-img { position:relative; display:flex; gap:3px; background:#eee9df; }
-        .product-img img { width:50%; flex:1; height:340px; object-fit:cover; object-position:top center; }
-        .product-img.solo img { width:100%; height:420px; }
-        .product-code { position:absolute; top:12px; left:12px; background:rgba(250,248,245,.94); color:#b8962e; font-weight:600; font-size:13px; letter-spacing:1px; padding:5px 12px; z-index: 10; }
+        .product-img { position:relative; display:flex; gap:4px; background:#eee; }
+        .product-img img { width:50%; flex:1; height:360px; object-fit:cover; object-position:top center; transition: transform 0.5s;}
+        .product:hover .product-img img { transform: scale(1.03); }
+        .product-img.solo img { width:100%; height:440px; }
+        .product-code { position:absolute; top:15px; left:15px; background:rgba(255,255,255,.95); color:var(--accent-gold); font-weight:600; font-size:12px; letter-spacing:1px; padding:6px 14px; z-index: 10; border-radius: 20px; box-shadow:0 2px 10px rgba(0,0,0,0.05); }
 
-        .product-body { padding:18px; display: flex; flex-direction: column; flex-grow: 1; }
-        .product-body h3 { font-family:'Playfair Display',serif; font-size:18px; color:#333; margin-bottom:8px; }
-        .product-body .tags { font-size:11px; color:#b8962e; letter-spacing:.5px; margin-bottom:10px; }
-        .product-body .size { font-size:11px; color:#888; margin-bottom:10px; }
-        .product-body .price { font-family:'Playfair Display',serif; font-size:21px; color:#b8962e; margin-bottom:14px; margin-top: auto; }
-        .product-body .price small { font-family:'Montserrat',sans-serif; font-size:11px; color:#888; }
+        .product-body { padding:24px; display: flex; flex-direction: column; flex-grow: 1; background: #fff; }
+        .product-body h3 { font-family:'Playfair Display',serif; font-size:20px; color:var(--text-dark); margin-bottom:8px; font-weight: 600;}
+        .product-body .tags { font-size:11px; color:var(--accent-gold); letter-spacing:1px; margin-bottom:12px; text-transform:uppercase;}
+        .product-body .size { font-size:12px; color:var(--text-light); margin-bottom:12px; }
+        .product-body .price { font-family:'Playfair Display',serif; font-size:24px; color:var(--text-dark); margin-bottom:20px; margin-top: auto; }
+        .product-body .price small { font-family:'Montserrat',sans-serif; font-size:11px; color:var(--text-light); letter-spacing:1px;}
         
-        .terms { max-width:1200px; margin:0 auto 30px; background:#faf8f5; border:1px solid #e8e2d6; padding:18px 24px; display:flex; flex-wrap:wrap; gap:14px 40px; justify-content:center; }
-        .terms div { font-size:13px; color:#555; }
-        .terms b { color:#b8962e; }
-        .terms em { font-style:normal; color:#a32d2d; }
+        .terms { max-width:1200px; margin:0 auto 40px; background:var(--bg-main); padding:20px 30px; display:flex; flex-wrap:wrap; gap:20px 50px; justify-content:center; border-radius: 12px; }
+        .terms div { font-size:13px; color:var(--text-mid); }
+        .terms b { color:var(--text-dark); font-weight: 600; }
+        .terms em { font-style:normal; color:#a35252; }
         
-        .product-body .act { display:flex; gap:8px; }
-        .btn-sm { flex:1; text-align:center; padding:12px 8px; font-size:12px; letter-spacing:1px; text-transform:uppercase; text-decoration:none; border:1px solid #b8962e; color:#b8962e; background:transparent; cursor:pointer; transition:.3s; font-family:inherit; font-weight: 600; }
-        .btn-sm:hover { background:#b8962e; color:#fff; }
-        .btn-sm.fill { background:#b8962e; color:#fff; }
-        .btn-sm.fill:hover { background:#9a7b22; }
+        .product-body .act { display:flex; gap:10px; }
+        .btn-sm { flex:1; text-align:center; padding:14px 10px; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; text-decoration:none; border:1px solid var(--accent-gold); color:var(--accent-gold); background:transparent; cursor:pointer; transition:.3s; font-family:inherit; font-weight: 500; border-radius: 30px; }
+        .btn-sm:hover { background:var(--accent-gold); color:#fff; }
+        .btn-sm.fill { background:var(--accent-gold); color:#fff; }
+        .btn-sm.fill:hover { background:var(--accent-gold-hover); border-color: var(--accent-gold-hover);}
 
-        .services { padding:90px 20px; background:#faf8f5; }
-        .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:30px; max-width:1200px; margin:0 auto; }
-        .card { background:#fff; padding:38px 24px; border:1px solid #e0dcd3; transition:.3s; }
-        .card:hover { border-color:#b8962e; transform:translateY(-4px); }
-        .card h3 { font-family:'Playfair Display',serif; font-size:21px; color:#333; margin-bottom:14px; }
-        .card p { font-size:14px; color:#666; }
+        .services { padding:100px 20px; background:var(--bg-main); }
+        .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:30px; max-width:1200px; margin:0 auto; }
+        .card { background:#fff; padding:45px 30px; border:none; border-radius: 16px; transition:.3s; box-shadow: var(--shadow-soft); text-align: center;}
+        .card:hover { transform:translateY(-6px); box-shadow: 0 20px 40px rgba(0,0,0,0.06); }
+        .card h3 { font-family:'Playfair Display',serif; font-size:22px; color:var(--text-dark); margin-bottom:16px; font-weight: 600;}
+        .card p { font-size:14px; color:var(--text-mid); line-height: 1.8;}
 
-        .about { padding:90px 20px; background:#fff; }
-        .about-inner { max-width:1000px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:50px; align-items:center; }
-        .about img { width:100%; height:420px; object-fit:cover; background:#eee9df; }
-        .about h3 { font-family:'Playfair Display',serif; font-size:26px; color:#b8962e; margin-bottom:18px; }
-        .about p { color:#666; font-size:14px; margin-bottom:14px; }
-        .stats { display:grid; grid-template-columns:1fr 1fr; gap:18px; margin-top:24px; }
-        .stat { border-left:3px solid #b8962e; padding-left:14px; }
-        .stat b { display:block; font-family:'Playfair Display',serif; font-size:24px; color:#333; }
-        .stat span { font-size:12px; color:#888; }
+        .about { padding:100px 20px; background:#fff; }
+        .about-inner { max-width:1100px; margin:0 auto; display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:center; }
+        .about img { width:100%; height:500px; object-fit:cover; border-radius: 16px; box-shadow: var(--shadow-soft);}
+        .about h3 { font-family:'Playfair Display',serif; font-size:32px; color:var(--text-dark); margin-bottom:20px; font-weight: 600;}
+        .about p { color:var(--text-mid); font-size:15px; margin-bottom:18px; line-height: 1.8;}
+        .stats { display:grid; grid-template-columns:1fr 1fr; gap:24px; margin-top:30px; }
+        .stat { padding-left:18px; border-left:3px solid var(--accent-gold); }
+        .stat b { display:block; font-family:'Playfair Display',serif; font-size:28px; color:var(--text-dark); font-weight:600; margin-bottom: 4px;}
+        .stat span { font-size:12px; color:var(--text-light); text-transform: uppercase; letter-spacing: 1px;}
 
-        .faq { padding:90px 20px; background:#faf8f5; }
+        .faq { padding:100px 20px; background:var(--bg-main); }
         .faq-list { max-width:840px; margin:0 auto; }
-        .faq-item { border-bottom:1px solid #ddd6c8; }
-        .faq-q { width:100%; text-align:left; padding:20px 40px 20px 0; background:none; border:none; font-family:inherit; font-size:16px; color:#333; cursor:pointer; position:relative; }
-        .faq-q::after { content:'+'; position:absolute; right:8px; top:18px; font-size:22px; color:#b8962e; }
-        .faq-item.open .faq-q::after { content:'−'; }
-        .faq-a { display:none; padding:0 40px 22px 0; color:#666; font-size:14px; }
+        .faq-item { border-bottom:1px solid var(--border-light); }
+        .faq-q { width:100%; text-align:left; padding:24px 40px 24px 0; background:none; border:none; font-family:inherit; font-size:16px; color:var(--text-dark); font-weight: 500; cursor:pointer; position:relative; transition: color 0.3s;}
+        .faq-q:hover { color: var(--accent-gold); }
+        .faq-q::after { content:'+'; position:absolute; right:8px; top:22px; font-size:24px; color:var(--accent-gold); font-weight: 300; transition: transform 0.3s;}
+        .faq-item.open .faq-q::after { content:'−'; transform: rotate(180deg); }
+        .faq-a { display:none; padding:0 40px 24px 0; color:var(--text-mid); font-size:14px; line-height: 1.8;}
         .faq-item.open .faq-a { display:block; }
 
-        .contact { padding:90px 20px; text-align:center; background:#fff; border-top:1px solid #e0dcd3; }
-        .contact h2 { font-family:'Playfair Display',serif; font-size:32px; margin-bottom:16px; color:#333; }
-        .contact > p { color:#666; margin-bottom:36px; }
-        .form-wrap { max-width:640px; margin:0 auto 34px; text-align:left; }
-        .form-row { display:grid; grid-template-columns:1fr 1fr; gap:16px; }
-        .form-wrap input, .form-wrap select, .form-wrap textarea { width:100%; padding:13px 14px; border:1px solid #d8d2c4; background:#faf8f5; font-family:inherit; font-size:14px; color:#333; margin-bottom:16px; }
-        .form-wrap textarea { min-height:110px; resize:vertical; }
-        .form-wrap label { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:#777; margin-bottom:6px; }
-        .contact-btns { display:flex; justify-content:center; gap:18px; flex-wrap:wrap; }
-        .btn-wa { background:#25D366; color:#fff; padding:14px 28px; text-decoration:none; font-weight:600; border-radius:4px; font-size:13px; }
-        .btn-wa:hover { background:#128C7E; }
-        .btn-email { background:#b8962e; color:#fff; padding:14px 28px; text-decoration:none; font-weight:600; border-radius:4px; font-size:13px; }
-        .btn-email:hover { background:#9a7b22; }
+        .contact { padding:100px 20px; text-align:center; background:#fff; }
+        .contact h2 { font-family:'Playfair Display',serif; font-size:36px; margin-bottom:16px; color:var(--text-dark); font-weight: 600;}
+        .contact > p { color:var(--text-mid); margin-bottom:40px; max-width: 700px; margin-left: auto; margin-right: auto; font-size: 15px;}
+        .form-wrap { max-width:680px; margin:0 auto 40px; text-align:left; background: var(--bg-main); padding: 40px; border-radius: 16px;}
+        .form-row { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+        .form-wrap input, .form-wrap select, .form-wrap textarea { width:100%; padding:15px 16px; border:1px solid var(--border-light); background:#fff; font-family:inherit; font-size:14px; color:var(--text-dark); margin-bottom:20px; border-radius: 8px; outline: none; transition: border 0.3s;}
+        .form-wrap input:focus, .form-wrap select:focus, .form-wrap textarea:focus { border-color: var(--accent-gold); }
+        .form-wrap textarea { min-height:120px; resize:vertical; }
+        .form-wrap label { display:block; font-size:12px; text-transform:uppercase; letter-spacing:1px; color:var(--text-mid); margin-bottom:8px; font-weight: 500;}
+        .contact-btns { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; margin-top: 10px;}
+        .btn-wa { background:#25D366; color:#fff; padding:16px 32px; text-decoration:none; font-weight:500; border-radius:30px; font-size:13px; letter-spacing: 1px; transition: 0.3s;}
+        .btn-wa:hover { background:#128C7E; transform: translateY(-2px); box-shadow: 0 4px 15px rgba(37,211,102,0.3);}
+        .btn-email { background:var(--text-dark); color:#fff; padding:16px 32px; text-decoration:none; font-weight:500; border-radius:30px; font-size:13px; letter-spacing: 1px; transition: 0.3s;}
+        .btn-email:hover { background:var(--accent-gold); transform: translateY(-2px); box-shadow: 0 4px 15px rgba(200,169,126,0.3);}
 
-        footer { background:#2e2a27; color:#bbb; text-align:center; padding:36px 20px; font-size:12px; }
-        footer a { color:#d4b96a; text-decoration:none; }
+        footer { background:var(--bg-main); color:var(--text-light); text-align:center; padding:50px 20px; font-size:12px; border-top: 1px solid var(--border-light); letter-spacing: 0.5px;}
+        footer a { color:var(--accent-gold); text-decoration:none; transition: color 0.3s;}
+        footer a:hover { color: var(--text-dark); }
 
         @media (max-width:768px) {
-            nav { padding:14px 20px; }
+            nav { padding:16px 20px; }
             .hamburger { display:block; }
-            .nav-links { display:none; position:absolute; top:100%; left:0; width:100%; background:#faf8f5; flex-direction:column; align-items:stretch; padding:10px 20px 20px; border-bottom:1px solid #e0dcd3; }
+            .nav-links { display:none; position:absolute; top:100%; left:0; width:100%; background:var(--bg-main); flex-direction:column; align-items:stretch; padding:20px; border-bottom:1px solid var(--border-light); box-shadow: 0 10px 20px rgba(0,0,0,0.05);}
             .nav-links.open { display:flex; }
-            .nav-links a { margin:0; padding:12px 0; border-bottom:1px solid #eee; }
-            .nav-cta { margin:14px 0 0; text-align:center; }
-            .hero-content h1 { font-size:36px; }
+            .nav-links a { margin:0; padding:15px 0; border-bottom:1px solid var(--border-light); text-align: center;}
+            .nav-cta { margin:20px 0 0; text-align:center; }
+            
+            .hero-content h1 { font-size:40px; }
             .hero-content p { font-size:14px; }
             
-            /* 手机端物流横幅适配 */
+            /* 手机端物流横幅适配：保持清晰 */
             .logistics-banner {
                 flex-direction: column;
-                gap: 10px;
-                padding: 15px;
-                font-size: 14px;
+                gap: 12px;
+                padding: 20px;
+                font-size: 18px;
+                width: 90%;
             }
             
-            .section-title { font-size:28px; }
-            .about-inner { grid-template-columns:1fr; }
-            .about img { height:300px; }
+            .section-title { font-size:32px; }
+            .about-inner { grid-template-columns:1fr; gap: 40px;}
+            .about img { height:350px; }
             .form-row { grid-template-columns:1fr; gap:0; }
+            .form-wrap { padding: 30px 20px; }
             .contact-btns { flex-direction:column; align-items:center; }
+            .products { grid-template-columns: 1fr; }
         }
     </style>
 </head>
@@ -217,9 +240,9 @@
         <span class="hero-badge">Wholesale $280 / piece · Ready to ship</span>
         <h1>Crafting Your Dream Gown</h1>
         
-        <!-- 新增：婚纱站醒目物流横幅 -->
+        <!-- 放大加粗、强调全球发货的物流横幅 (柔和高级版) -->
         <div class="logistics-banner">
-            <div class="logistics-item">✈️ <span>Global Door-to-Door</span></div>
+            <div class="logistics-item">🌍 <span>Global Shipping</span></div>
             <div class="logistics-item">🛃 <span>Double Customs Clearance</span></div>
             <div class="logistics-item">💰 <span>Tax Included for Select Countries</span></div>
         </div>
@@ -280,7 +303,7 @@
         <div class="faq-item"><button class="faq-q">What is your minimum order quantity?</button><div class="faq-a">We offer low MOQ for emerging brands. Please contact us with the style and quantity you need and we will confirm the best option.</div></div>
         <div class="faq-item"><button class="faq-q">Can you make custom sizes or colors?</button><div class="faq-a">Yes. In-stock styles support color customization, and OEM/ODM orders can be made to your measurements, fabric choice and private label tags. Style SU01 is made of premium satin and can be produced in any color you choose.</div></div>
         <div class="faq-item"><button class="faq-q">What is the wholesale price?</button><div class="faq-a">All in-stock styles are USD 280 per piece. Contact us for volume discounts and shipping quotes.</div></div>
-        <div class="faq-item"><button class="faq-q">Do you ship to my country?</button><div class="faq-a">Yes. We offer door-to-door freight with double customs clearance. Tell us your destination country and we will confirm the route and cost.</div></div>
+        <div class="faq-item"><button class="faq-q">Do you ship to my country?</button><div class="faq-a">Yes. We offer global door-to-door freight with double customs clearance. Tell us your destination country and we will confirm the route and cost.</div></div>
         <div class="faq-item"><button class="faq-q">Are duties and taxes included?</button><div class="faq-a">It depends on the destination country. Some routes are tax-included and others are not. Please contact us before ordering so we can confirm the exact landed cost for your country.</div></div>
         <div class="faq-item"><button class="faq-q">How do I get a price list?</button><div class="faq-a">Click "Inquire" on any style above, or use the form below. Include the item number and quantity and we will reply by email or WhatsApp.</div></div>
         <div class="faq-item"><button class="faq-q">Where are you located?</button><div class="faq-a">Our workshop is in Guangzhou, China. We ship worldwide with door-to-door delivery and customs clearance.</div></div>
@@ -305,7 +328,7 @@
         </div>
         <label for="fmsg">Message</label>
         <textarea id="fmsg" placeholder="Tell us what you need..."></textarea>
-        <button type="submit" class="btn btn-gold" style="border:none;cursor:pointer;">Send inquiry</button>
+        <button type="submit" class="btn btn-gold" style="border:none;cursor:pointer; width:100%;">Send inquiry</button>
     </form>
     <div class="contact-btns">
         <a href="https://wa.me/8617551350093?text=Hi,%20I%20am%20interested%20in%20your%20bridal%20collection." target="_blank" rel="noopener" class="btn-wa">WhatsApp 1</a>
