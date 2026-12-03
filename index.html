@@ -47,13 +47,41 @@
         .hamburger { display:none; background:none; border:none; cursor:pointer; padding:8px; }
         .hamburger span { display:block; width:26px; height:2px; background:#333; margin:5px 0; transition:.3s; }
 
-        /* 图片在仓库根目录 */
+        /* 首屏背景图 */
         .hero { min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center; background:linear-gradient(rgba(255,255,255,.18),rgba(0,0,0,.42)), url('L6002-1.jpg') center/cover no-repeat; }
-        .hero-content { padding:100px 20px 20px; }
+        .hero-content { padding:100px 20px 20px; display: flex; flex-direction: column; align-items: center; }
         .hero-content h1 { font-family:'Playfair Display',serif; font-size:56px; color:#fff; margin-bottom:20px; letter-spacing:2px; text-shadow:2px 2px 10px rgba(0,0,0,.5); }
         .hero-content p { font-size:16px; max-width:620px; margin:0 auto 16px; color:#fff; text-shadow:1px 1px 5px rgba(0,0,0,.5); }
-        .hero-badge { display:inline-block; border:1px solid rgba(255,255,255,.8); color:#fff; padding:6px 18px; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:26px; }
-        .hero-btns { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-top:30px; }
+        .hero-badge { display:inline-block; border:1px solid rgba(255,255,255,.8); color:#fff; padding:6px 18px; font-size:12px; letter-spacing:2px; text-transform:uppercase; margin-bottom:20px; }
+        
+        /* 婚纱站专属物流横幅 */
+        .logistics-banner {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 24px;
+            background: rgba(20, 20, 20, 0.6); /* 更深的底色，凸显婚纱的高级感 */
+            border: 2px solid #d4af37; /* 金色边框 */
+            border-radius: 8px;
+            padding: 12px 28px;
+            margin: 0 auto 30px;
+            font-size: 16px;
+            color: #fff;
+            font-weight: 600;
+            text-shadow: 1px 1px 3px rgba(0,0,0,0.5);
+            flex-wrap: wrap;
+            backdrop-filter: blur(4px);
+        }
+        .logistics-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .logistics-item span {
+            color: #f7e3a1; /* 淡金色文字 */
+        }
+
+        .hero-btns { display:flex; gap:16px; justify-content:center; flex-wrap:wrap; margin-top:20px; }
         .btn { display:inline-block; padding:15px 38px; border:1px solid #fff; color:#fff; background:rgba(0,0,0,.2); text-decoration:none; text-transform:uppercase; letter-spacing:2px; font-size:13px; transition:.3s; }
         .btn:hover { background:#fff; color:#333; }
         .btn-gold { background:#b8962e; border-color:#b8962e; }
@@ -81,7 +109,6 @@
         .product-img img { width:50%; flex:1; height:340px; object-fit:cover; object-position:top center; }
         .product-img.solo img { width:100%; height:420px; }
         .product-code { position:absolute; top:12px; left:12px; background:rgba(250,248,245,.94); color:#b8962e; font-weight:600; font-size:13px; letter-spacing:1px; padding:5px 12px; z-index: 10; }
-        .product-img:hover
 
         .product-body { padding:18px; display: flex; flex-direction: column; flex-grow: 1; }
         .product-body h3 { font-family:'Playfair Display',serif; font-size:18px; color:#333; margin-bottom:8px; }
@@ -153,6 +180,15 @@
             .nav-cta { margin:14px 0 0; text-align:center; }
             .hero-content h1 { font-size:36px; }
             .hero-content p { font-size:14px; }
+            
+            /* 手机端物流横幅适配 */
+            .logistics-banner {
+                flex-direction: column;
+                gap: 10px;
+                padding: 15px;
+                font-size: 14px;
+            }
+            
             .section-title { font-size:28px; }
             .about-inner { grid-template-columns:1fr; }
             .about img { height:300px; }
@@ -180,7 +216,16 @@
     <div class="hero-content">
         <span class="hero-badge">Wholesale $280 / piece · Ready to ship</span>
         <h1>Crafting Your Dream Gown</h1>
-        <p>16 ready-to-ship luxury bridal gowns at USD 280 per piece, with door-to-door freight and customs clearance. From French lace to hand-beaded details, we bring your vision to life.</p>
+        
+        <!-- 新增：婚纱站醒目物流横幅 -->
+        <div class="logistics-banner">
+            <div class="logistics-item">✈️ <span>Global Door-to-Door</span></div>
+            <div class="logistics-item">🛃 <span>Double Customs Clearance</span></div>
+            <div class="logistics-item">💰 <span>Tax Included for Select Countries</span></div>
+        </div>
+
+        <p>16 ready-to-ship luxury bridal gowns at USD 280 per piece. From French lace to hand-beaded details, we bring your vision to life.</p>
+        
         <div class="hero-btns">
             <a href="#stock" class="btn btn-gold">Shop In-Stock Gowns</a>
             <a href="#contact" class="btn">Inquire Now</a>
