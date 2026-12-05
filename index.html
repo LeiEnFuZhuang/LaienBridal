@@ -2,6 +2,18 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
+
+    <!-- ===== 新增 1：GA4 统计（与主站共用同一个 G-BQPVW683Z8，数据合并）===== -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BQPVW683Z8"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-BQPVW683Z8');
+    </script>
+    <!-- 新增：GSC 验证。去 Search Console 复制验证码，把 CONTENT_HERE 替换掉；不用就删掉这一行 -->
+    <!-- <meta name="google-site-verification" content="CONTENT_HERE"> -->
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Luxury Bridal Gowns | MOQ 1 Piece | Laien Bridal</title>
     <meta name="description" content="Laien Bridal: 16 ready-to-ship wedding gowns available from just 1 piece. Plus bespoke OEM/ODM manufacturing. French lace, hand-beading. Guangzhou, China.">
@@ -30,6 +42,85 @@
       "description": "Wedding gown manufacturer and ready-to-ship bridal collection.",
       "email": "bridal@laingarments.com",
       "address": { "@type": "PostalAddress", "addressLocality": "Guangzhou", "addressCountry": "CN" }
+    }
+    </script>
+
+    <!-- ===== 新增 2：FAQ 结构化数据（让 Google 有机会显示问答摘要）===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do you have gowns in stock?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. 16 styles are ready to ship in standard US 2–20 / EU 32–50 sizes. See the In-Stock Collection above and send us the item number."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is your minimum order quantity?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "For our in-stock collection, there is no minimum order quantity (MOQ). You can order just 1 piece. For OEM/ODM custom manufacturing, the MOQ depends on the design but remains flexible for emerging brands."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you make custom sizes or colors?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. In-stock styles support color customization, and OEM/ODM orders can be made to your measurements, fabric choice and private label tags. Style SU01 is made of premium satin and can be produced in any color you choose."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do you ship to my country?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We offer global door-to-door freight with double customs clearance. Tell us your destination country and we will confirm the route and cost."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are duties and taxes included?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the destination country. Some routes are tax-included and others are not. Please contact us before ordering so we can confirm the exact landed cost for your country."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <!-- ===== 新增 3：产品清单结构化数据（让 Google 识别 17 个款式）===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ItemList",
+      "name": "Laien Bridal Ready-to-Ship Collection",
+      "numberOfItems": 17,
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"item":{"@type":"Product","name":"SU01 Premium Satin Ball Gown","image":"https://bridal.laingarments.com/SU01-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":2,"item":{"@type":"Product","name":"J63010 Off-Shoulder Lace A-Line","image":"https://bridal.laingarments.com/J63010-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":3,"item":{"@type":"Product","name":"L6004 Off-Shoulder Lace Chapel","image":"https://bridal.laingarments.com/L6004-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":4,"item":{"@type":"Product","name":"J63035 Off-Shoulder Long Sleeve","image":"https://bridal.laingarments.com/J63035-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":5,"item":{"@type":"Product","name":"J65028 Long Sleeve Lace Backless","image":"https://bridal.laingarments.com/J65028-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":6,"item":{"@type":"Product","name":"J63030 Simple Satin Chapel","image":"https://bridal.laingarments.com/J63030-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":7,"item":{"@type":"Product","name":"J65043 Simple Spaghetti Strap","image":"https://bridal.laingarments.com/J65043-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":8,"item":{"@type":"Product","name":"J65042 Spaghetti Strap Tulle","image":"https://bridal.laingarments.com/J65042-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":9,"item":{"@type":"Product","name":"J65018 Square Neck A-Line","image":"https://bridal.laingarments.com/J65018-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":10,"item":{"@type":"Product","name":"J65011 Simple Strap Ball Gown","image":"https://bridal.laingarments.com/J65011-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":11,"item":{"@type":"Product","name":"J65041 Deep V Lace Mermaid","image":"https://bridal.laingarments.com/J65041-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":12,"item":{"@type":"Product","name":"J65019 Lace Mermaid Backless","image":"https://bridal.laingarments.com/J65019-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":13,"item":{"@type":"Product","name":"L6002 Sweetheart Beaded Lace","image":"https://bridal.laingarments.com/L6002-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":14,"item":{"@type":"Product","name":"J5045 Floral Lace Backless","image":"https://bridal.laingarments.com/J5045-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":15,"item":{"@type":"Product","name":"J65045 Strapless Lace Ball Gown","image":"https://bridal.laingarments.com/J65045-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":16,"item":{"@type":"Product","name":"J65024 Strapless Lace Ball Gown","image":"https://bridal.laingarments.com/J65024-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}},
+        {"@type":"ListItem","position":17,"item":{"@type":"Product","name":"J65025 Sweetheart Beaded Ball","image":"https://bridal.laingarments.com/J65025-1.jpg","offers":{"@type":"Offer","price":"280","priceCurrency":"USD","availability":"https://schema.org/InStock"}}}
+      ]
     }
     </script>
 
@@ -73,398 +164,4 @@
         
         /* 放大副标题 */
         .hero-subtitle { font-size: 15px; text-transform: uppercase; letter-spacing: 3px; color: var(--accent-gold); margin-bottom: 24px; display: block; font-weight: 600;}
-        .hero-text h1 { font-family: var(--font-serif); font-size: 72px; font-weight: 400; line-height: 1.1; color: var(--text-dark); margin-bottom: 30px; }
-        .hero-text p { font-size: 16px; color: var(--text-mid); font-weight: 300; margin-bottom: 40px; max-width: 480px; }
-        
-        /* 重点放大：物流信息栏 */
-        .hero-logistics { 
-            display: flex; align-items: center; flex-wrap: wrap; gap: 15px; 
-            font-size: 16px; /* 字体放大 */
-            font-weight: 500; /* 加粗 */
-            letter-spacing: 1px; 
-            color: var(--text-dark); /* 颜色加深 */
-            margin-bottom: 40px; 
-            border-top: 1px solid var(--border-color); 
-            padding-top: 25px; 
-        }
-        .hero-logistics span.dot { color: var(--accent-gold); font-size: 20px; font-weight: bold;}
-        
-        .hero-btns { display: flex; gap: 20px; }
-        .btn { display: inline-block; padding: 18px 40px; font-size: 14px; letter-spacing: 2px; text-transform: uppercase; font-weight: 500; transition: all 0.4s; border: 1px solid transparent; }
-        .btn-dark { background: var(--text-dark); color: var(--bg-main); }
-        .btn-dark:hover { background: var(--accent-gold); }
-        .btn-outline { border-color: var(--text-dark); color: var(--text-dark); }
-        .btn-outline:hover { background: var(--text-dark); color: var(--bg-main); }
-
-        .hero-image { height: 85vh; width: 100%; object-fit: cover; object-position: top center; }
-
-        /* 通用区块标题 */
-        .section-header { text-align: center; margin-bottom: 70px; }
-        .section-title { font-family: var(--font-serif); font-size: 46px; font-weight: 400; color: var(--text-dark); margin-bottom: 15px; letter-spacing: 1px; }
-        
-        /* 放大区块副标题 */
-        .section-sub { font-size: 15px; color: var(--text-mid); letter-spacing: 1.5px; text-transform: uppercase; font-weight: 500;}
-
-        /* 现货区 */
-        .stock { padding: 120px 6%; }
-        .filters { display: flex; flex-wrap: wrap; justify-content: center; gap: 30px; margin-bottom: 60px; }
-        .filter { background: transparent; border: none; color: var(--text-light); font-family: var(--font-sans); font-size: 14px; text-transform: uppercase; letter-spacing: 2px; font-weight: 500; cursor: pointer; transition: .3s; padding-bottom: 5px; border-bottom: 1px solid transparent; }
-        .filter:hover, .filter.active { color: var(--text-dark); border-bottom-color: var(--text-dark); }
-        
-        .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr)); gap: 60px 40px; max-width: 1400px; margin: 0 auto; }
-        
-        .product { display: none; flex-direction: column; background: transparent; border: none; transition: transform 0.4s; }
-        .product.show { display: flex; }
-        .product:hover { transform: translateY(-5px); }
-        
-        .product-img { position: relative; display: flex; gap: 2px; overflow: hidden; background: #eae8e2; margin-bottom: 25px; }
-        .product-img img { width: 50%; height: 460px; object-fit: cover; object-position: top center; transition: transform 0.6s cubic-bezier(0.25, 1, 0.5, 1); }
-        .product-img.solo img { width: 100%; height: 550px; }
-        .product:hover .product-img img { transform: scale(1.04); }
-        
-        .product-code { position: absolute; top: 20px; left: 20px; background: transparent; color: #fff; font-family: var(--font-sans); font-weight: 500; font-size: 13px; letter-spacing: 2px; padding: 4px 10px; z-index: 10; mix-blend-mode: difference; }
-
-        .product-body { text-align: left; padding: 0 5px; }
-        /* 放大产品标题 */
-        .product-body h3 { font-family: var(--font-serif); font-size: 26px; font-weight: 500; color: var(--text-dark); margin-bottom: 6px; }
-        /* 放大材质标签 */
-        .product-body .tags { font-size: 13px; color: var(--text-light); letter-spacing: 1px; margin-bottom: 15px; text-transform: uppercase; }
-        
-        /* 规格与 MOQ 行 */
-        .product-body .size-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; }
-        /* 放大尺码 */
-        .product-body .size { font-size: 14px; color: var(--text-mid); font-style: italic; }
-        /* 重点放大：MOQ 标签 */
-        .product-body .moq-highlight { 
-            font-size: 14px; 
-            background: transparent; 
-            border: 1px solid var(--accent-gold);
-            color: var(--accent-gold); 
-            padding: 3px 12px; 
-            border-radius: 4px; 
-            font-weight: 600; 
-            letter-spacing: 1px;
-        }
-        
-        .product-body .price-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
-        /* 重点放大：价格 */
-        .product-body .price { font-family: var(--font-sans); font-size: 28px; font-weight: 600; color: var(--text-dark); }
-        .product-body .price small { font-family: var(--font-sans); font-size: 14px; color: var(--text-light); font-weight: 400; letter-spacing: 1px; }
-        
-        .product-body .act { display: flex; }
-        .btn-sm { width: 100%; text-align: center; padding: 16px; font-size: 14px; font-weight: 500; letter-spacing: 2px; text-transform: uppercase; text-decoration: none; border: 1px solid var(--text-dark); color: var(--text-dark); background: transparent; cursor: pointer; transition: .4s; font-family: var(--font-sans); }
-        .btn-sm:hover { background: var(--text-dark); color: var(--bg-main); }
-
-        /* 服务特色区 */
-        .services { padding: 120px 6%; background: #fff; border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color); }
-        .grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 50px; max-width: 1200px; margin: 0 auto; }
-        .card { text-align: center; padding: 20px; }
-        .card h3 { font-family: var(--font-serif); font-size: 28px; color: var(--text-dark); margin-bottom: 20px; font-weight: 500; }
-        .card p { font-size: 15px; color: var(--text-mid); font-weight: 300; line-height: 1.8;}
-
-        /* 关于我们 */
-        .about { padding: 120px 6%; }
-        .about-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
-        .about img { width: 100%; height: 650px; object-fit: cover; }
-        .about h3 { font-family: var(--font-serif); font-size: 42px; color: var(--text-dark); margin-bottom: 30px; font-weight: 400;}
-        .about p { color: var(--text-mid); font-size: 16px; margin-bottom: 20px; font-weight: 300; line-height: 2;}
-        .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 30px; margin-top: 40px; }
-        .stat { padding-left: 20px; border-left: 2px solid var(--accent-gold); }
-        .stat b { display: block; font-family: var(--font-serif); font-size: 36px; color: var(--text-dark); font-weight: 500; margin-bottom: 5px;}
-        .stat span { font-size: 13px; color: var(--text-mid); text-transform: uppercase; letter-spacing: 2px; font-weight: 500;}
-
-        /* FAQ */
-        .faq { padding: 120px 6%; background: #fff; border-top: 1px solid var(--border-color);}
-        .faq-list { max-width: 900px; margin: 0 auto; }
-        .faq-item { border-bottom: 1px solid var(--border-color); }
-        .faq-q { width: 100%; text-align: left; padding: 28px 0; background: none; border: none; font-family: var(--font-serif); font-size: 22px; color: var(--text-dark); cursor: pointer; position: relative; transition: color 0.3s; }
-        .faq-q:hover { color: var(--accent-gold); }
-        .faq-q::after { content:'+'; position:absolute; right:0; top:25px; font-size:26px; color:var(--accent-gold); font-weight: 300; transition: transform 0.3s;}
-        .faq-item.open .faq-q::after { content:'−'; transform: rotate(180deg); }
-        .faq-a { display:none; padding:0 0 28px 0; color:var(--text-mid); font-size:16px; font-weight: 400; line-height: 1.8;}
-        .faq-item.open .faq-a { display:block; }
-
-        /* 联系表单 */
-        .contact { padding: 120px 6%; text-align:center; }
-        .contact h2 { font-family: var(--font-serif); font-size: 46px; margin-bottom: 20px; color: var(--text-dark); font-weight: 400;}
-        .contact > p { color:var(--text-mid); margin-bottom:50px; font-size: 16px; font-weight: 300; max-width: 700px; margin-left: auto; margin-right: auto;}
-        .form-wrap { max-width:750px; margin:0 auto 50px; text-align:left; }
-        .form-row { display:grid; grid-template-columns:1fr 1fr; gap:30px; }
-        .form-wrap input, .form-wrap select, .form-wrap textarea { width:100%; padding:15px 0; border:none; border-bottom:1px solid var(--border-color); background:transparent; font-family:var(--font-sans); font-size:15px; color:var(--text-dark); margin-bottom:25px; outline: none; transition: border 0.3s; }
-        .form-wrap input:focus, .form-wrap select:focus, .form-wrap textarea:focus { border-bottom-color: var(--accent-gold); }
-        .form-wrap textarea { min-height:120px; resize:vertical; }
-        .form-wrap label { display:block; font-size:12px; text-transform:uppercase; letter-spacing:2px; color:var(--text-mid); margin-bottom:5px; font-weight: 500;}
-        
-        .contact-btns { display:flex; justify-content:center; gap:20px; flex-wrap:wrap; }
-        .btn-wa { background:var(--text-dark); color:var(--bg-main); padding:18px 45px; font-size:14px; font-weight: 500; letter-spacing:2px; text-transform:uppercase; transition: 0.3s;}
-        .btn-wa:hover { background:var(--accent-gold); }
-        .btn-email { background:transparent; border: 1px solid var(--text-dark); color:var(--text-dark); padding:18px 45px; font-size:14px; font-weight: 500; letter-spacing:2px; text-transform:uppercase; transition: 0.3s;}
-        .btn-email:hover { background: var(--text-dark); color: var(--bg-main); }
-
-        footer { background:var(--bg-main); color:var(--text-mid); text-align:center; padding:60px 20px; font-size:12px; border-top: 1px solid var(--border-color); letter-spacing: 2px; text-transform: uppercase; font-weight: 500;}
-        footer a { color:var(--text-dark); transition: color 0.3s;}
-
-        @media (max-width: 992px) {
-            .hero { grid-template-columns: 1fr; padding-top: 40px; gap: 40px; text-align: center; }
-            .hero-text { padding-right: 0; display: flex; flex-direction: column; align-items: center; }
-            .hero-logistics { justify-content: center; font-size: 15px; }
-            .hero-image { height: 60vh; }
-            .about-inner { grid-template-columns: 1fr; gap: 40px; }
-            .grid { grid-template-columns: 1fr; gap: 40px; }
-        }
-
-        @media (max-width: 768px) {
-            nav { padding: 15px 20px; }
-            .hamburger { display:block; }
-            .nav-links { display:none; position:absolute; top:100%; left:0; width:100%; background:var(--bg-main); flex-direction:column; align-items:stretch; padding:20px; border-bottom:1px solid var(--border-color); }
-            .nav-links.open { display:flex; }
-            .nav-links a { margin:0; padding:15px 0; text-align: center; border-bottom: 1px solid var(--border-color); }
-            .nav-cta { margin-top: 15px; }
-            
-            .hero-text h1 { font-size: 52px; }
-            .section-title { font-size: 36px; }
-            .products { grid-template-columns: 1fr; }
-            .product-img img { height: 400px; }
-            .form-row { grid-template-columns: 1fr; gap: 0; }
-            .hero-logistics span.dot { display: none; }
-            .hero-logistics { flex-direction: column; gap: 10px; }
-        }
-    </style>
-</head>
-<body>
-
-<nav>
-    <a href="index.html" class="logo">Laien Bridal</a>
-    <button class="hamburger" aria-label="Menu" id="hamburger"><span></span><span></span><span></span></button>
-    <div class="nav-links" id="navLinks">
-        <a href="#stock">Collection</a>
-        <a href="#services">Atelier</a>
-        <a href="#about">About</a>
-        <a href="#faq">FAQ</a>
-        <a href="#contact" class="nav-cta">Inquire</a>
-    </div>
-</nav>
-
-<section class="hero">
-    <div class="hero-text">
-        <span class="hero-subtitle">Ready-to-Ship · MOQ 1 Piece · OEM / ODM</span>
-        <h1>Crafting Your Dream Gown</h1>
-        <p>16 ready-to-ship luxury bridal gowns at USD 280 per piece. From intricate French lace to delicate hand-beaded details, we bring your vision to life.</p>
-        
-        <!-- 重点放大的物流信息 -->
-        <div class="hero-logistics">
-            <div>📦 No MOQ (From 1 pc)</div>
-            <span class="dot">·</span>
-            <div>🌍 Global Shipping</div>
-            <span class="dot">·</span>
-            <div>🛃 Double Clearance</div>
-            <span class="dot">·</span>
-            <div>💰 Tax Included (Select Countries)</div>
-        </div>
-
-        <div class="hero-btns">
-            <a href="#stock" class="btn btn-dark">Shop The Collection</a>
-            <a href="#contact" class="btn btn-outline">Request Catalog</a>
-        </div>
-    </div>
-    <div class="hero-image-wrapper">
-        <img src="L6002-1.jpg" alt="Luxury Bridal Gown" class="hero-image">
-    </div>
-</section>
-
-<section id="stock" class="stock">
-    <div class="section-header">
-        <h2 class="section-title">The In-Stock Collection</h2>
-        <p class="section-sub">Available in US 2-20 / EU 32-50 · MOQ: 1 Piece · Click to Inquire</p>
-    </div>
-    
-    <div class="filters" id="filters"></div>
-    <div class="products" id="products"></div>
-</section>
-
-<section id="services" class="services">
-    <div class="section-header">
-        <h2 class="section-title">Our Atelier Services</h2>
-    </div>
-    <div class="grid">
-        <div class="card">
-            <h3>Bespoke OEM</h3>
-            <p>Send us your tech packs or sketches. We develop the pattern from scratch to create a 100% exclusive masterpiece for your brand.</p>
-        </div>
-        <div class="card">
-            <h3>Premium ODM</h3>
-            <p>Browse our exclusive collection. We support fabric upgrades, color customization, and private label tags to match your vision.</p>
-        </div>
-        <div class="card">
-            <h3>Master Craftsmanship</h3>
-            <p>Our artisans specialize in intricate detailing: French lace, hand-beading, 3D floral appliques, and premium feather textures.</p>
-        </div>
-    </div>
-</section>
-
-<section id="about" class="about">
-    <div class="about-inner">
-        <div class="about-text">
-            <h3>About Laien Bridal</h3>
-            <p>Laien Bridal is a wedding gown manufacturer based in Guangzhou, China, serving bridal boutiques, designers and retailers worldwide. We combine in-house pattern making, skilled handwork and flexible production to deliver consistent quality at competitive prices.</p>
-            <p>From ready-to-ship styles to fully custom OEM/ODM programs, every gown is finished with the same attention to lace, beading and fit.</p>
-            <div class="stats">
-                <div class="stat"><b>16</b><span>Ready styles</span></div>
-                <div class="stat"><b>US 2–20</b><span>Standard sizes</span></div>
-                <div class="stat"><b>OEM</b><span>Private label</span></div>
-                <div class="stat"><b>1 Pc</b><span>No MOQ</span></div>
-            </div>
-        </div>
-        <img src="J65025-1.jpg" alt="Hand-beaded bridal gown detail" loading="lazy">
-    </div>
-</section>
-
-<section id="faq" class="faq">
-    <div class="section-header">
-        <h2 class="section-title">Frequently Asked Questions</h2>
-    </div>
-    <div class="faq-list">
-        <div class="faq-item"><button class="faq-q">Do you have gowns in stock?</button><div class="faq-a">Yes. 16 styles are ready to ship in standard US 2–20 / EU 32–50 sizes. See the In-Stock Collection above and send us the item number.</div></div>
-        <div class="faq-item"><button class="faq-q">What is your minimum order quantity?</button><div class="faq-a">For our in-stock collection, there is <strong>no minimum order quantity (MOQ)</strong>. You can order just 1 piece. For OEM/ODM custom manufacturing, the MOQ depends on the design but remains flexible for emerging brands.</div></div>
-        <div class="faq-item"><button class="faq-q">Can you make custom sizes or colors?</button><div class="faq-a">Yes. In-stock styles support color customization, and OEM/ODM orders can be made to your measurements, fabric choice and private label tags. Style SU01 is made of premium satin and can be produced in any color you choose.</div></div>
-        <div class="faq-item"><button class="faq-q">Do you ship to my country?</button><div class="faq-a">Yes. We offer global door-to-door freight with double customs clearance. Tell us your destination country and we will confirm the route and cost.</div></div>
-        <div class="faq-item"><button class="faq-q">Are duties and taxes included?</button><div class="faq-a">It depends on the destination country. Some routes are tax-included and others are not. Please contact us before ordering so we can confirm the exact landed cost for your country.</div></div>
-    </div>
-</section>
-
-<section id="contact" class="contact">
-    <h2>Start Your Bridal Collection</h2>
-    <p>Wholesale USD 280 / piece · 1 Piece Minimum · door-to-door freight with double customs clearance. Tell us the style number, quantity and destination country, and we will confirm availability and whether duties are included.</p>
-    
-    <form class="form-wrap" id="inquiryForm">
-        <div class="form-row">
-            <div><label>Your name</label><input id="fname" required placeholder="Jane Smith"></div>
-            <div><label>Email</label><input id="femail" type="email" required placeholder="jane@store.com"></div>
-        </div>
-        <div class="form-row">
-            <div><label>Style number</label><input id="fstyle" placeholder="e.g. J65028"></div>
-            <div><label>Quantity</label><input id="fqty" placeholder="e.g. 1 pc"></div>
-        </div>
-        <div class="form-row">
-            <div><label>Destination country</label><input id="fcountry" placeholder="e.g. United States"></div>
-            <div><label>Tax preference</label>
-                <select id="ftax">
-                    <option value="yes">Please quote tax-included</option>
-                    <option value="no">Please quote tax-excluded</option>
-                    <option value="ask">Not sure — please advise</option>
-                </select>
-            </div>
-        </div>
-        <label>Message</label>
-        <textarea id="fmsg" placeholder="Tell us what you need..."></textarea>
-        <button type="submit" class="btn btn-dark" style="width:100%; border:none; cursor:pointer;">Send Inquiry</button>
-    </form>
-    
-    <div class="contact-btns">
-        <a href="https://wa.me/8617551350093?text=Hi,%20I%20am%20interested%20in%20your%20bridal%20collection." target="_blank" rel="noopener" class="btn-wa">WhatsApp 1</a>
-        <a href="https://wa.me/8613534489365?text=Hi,%20I%20am%20interested%20in%20your%20bridal%20collection." target="_blank" rel="noopener" class="btn-wa">WhatsApp 2</a>
-        <a href="mailto:bridal@laingarments.com?subject=Bridal%20Collection%20Inquiry" class="btn-email">Email Us</a>
-    </div>
-</section>
-
-<footer>
-    <p>&copy; 2026 Laien Bridal. Guangzhou, China. &nbsp;·&nbsp; <a href="mailto:bridal@laingarments.com">bridal@laingarments.com</a></p>
-</footer>
-
-<script>
-const STYLES = [
-  {code:'SU01', name:'Premium Satin Ball Gown', tags:'Premium Satin / Custom Color', series:'ballgown', imgs:1},
-  {code:'J63010', name:'Off-Shoulder Lace A-Line', tags:'Off-Shoulder / Lace Applique', series:'offshoulder', imgs:2},
-  {code:'L6004',  name:'Off-Shoulder Lace Chapel', tags:'Off-Shoulder / Chapel Train', series:'offshoulder', imgs:4},
-  {code:'J63035', name:'Off-Shoulder Long Sleeve', tags:'Off-Shoulder / Soft Tulle', series:'offshoulder', imgs:3},
-  {code:'J65028', name:'Long Sleeve Lace Backless', tags:'Long Sleeve / Satin', series:'sleeve', imgs:3},
-  {code:'J63030', name:'Simple Satin Chapel', tags:'Satin / Chapel Train', series:'simple', imgs:4},
-  {code:'J65043', name:'Simple Spaghetti Strap', tags:'Spaghetti Strap / Tulle', series:'simple', imgs:1},
-  {code:'J65042', name:'Spaghetti Strap Tulle', tags:'Spaghetti Strap / Full Skirt', series:'simple', imgs:1},
-  {code:'J65018', name:'Square Neck A-Line', tags:'Square Neck / Lace', series:'simple', imgs:1},
-  {code:'J65011', name:'Simple Strap Ball Gown', tags:'Strap / Floor Length', series:'simple', imgs:1},
-  {code:'J65041', name:'Deep V Lace Mermaid', tags:'Deep V / Mermaid', series:'mermaid', imgs:2},
-  {code:'J65019', name:'Lace Mermaid Backless', tags:'Lace / Backless', series:'mermaid', imgs:1},
-  {code:'L6002',  name:'Sweetheart Beaded Lace', tags:'Sweetheart / Beaded', series:'mermaid', imgs:3},
-  {code:'J5045',  name:'Floral Lace Backless', tags:'Floral Lace / Lace-Up', series:'mermaid', imgs:1},
-  {code:'J65045', name:'Strapless Lace Ball Gown', tags:'Strapless / Ball Gown', series:'mermaid', imgs:3},
-  {code:'J65024', name:'Strapless Lace Ball Gown', tags:'Strapless / Lace', series:'ballgown', imgs:4},
-  {code:'J65025', name:'Sweetheart Beaded Ball', tags:'Sweetheart / Beaded', series:'ballgown', imgs:3}
-];
-const FILTERS = [
-  ['all','All Styles'],['offshoulder','Off-Shoulder'],['sleeve','Long Sleeve'],
-  ['simple','Simple'],['mermaid','Mermaid'],['ballgown','Ball Gown']
-];
-const waText = code => encodeURIComponent('Hi, I am interested in style ' + code + ' at USD 280/piece. I understand there is no MOQ. Please confirm stock, sizes and shipping to my country.');
-
-const productsEl = document.getElementById('products');
-productsEl.innerHTML = STYLES.map(s => {
-  const imgs = s.imgs > 1
-    ? `<img src="${s.code}-1.jpg" alt="${s.name}" loading="lazy"><img src="${s.code}-2.jpg" alt="${s.name} detail" loading="lazy">`
-    : `<img src="${s.code}-1.jpg" alt="${s.name}" loading="lazy">`;
-  return `
-  <article class="product show" data-series="${s.series}">
-    <div class="product-img ${s.imgs > 1 ? '' : 'solo'}">
-      <span class="product-code">${s.code}</span>
-      ${imgs}
-    </div>
-    <div class="product-body">
-      <h3>${s.name}</h3>
-      <div class="tags">${s.tags}</div>
-      
-      <div class="size-row">
-        <div class="size">US 2–20 / EU 32–50</div>
-        <div class="moq-highlight">MOQ: 1 Piece</div>
-      </div>
-      
-      <div class="price-row">
-        <div class="price">$280 <small>/ pc</small></div>
-      </div>
-      <div class="act">
-        <a class="btn-sm" href="https://wa.me/8617551350093?text=${waText(s.code)}" target="_blank" rel="noopener">Inquire</a>
-      </div>
-    </div>
-  </article>`;
-}).join('');
-
-document.getElementById('filters').innerHTML = FILTERS.map((f,i) =>
-  `<button class="filter ${i===0?'active':''}" data-filter="${f[0]}">${f[1]}</button>`).join('');
-
-document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click', () => {
-  document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  const f = btn.dataset.filter;
-  document.querySelectorAll('.product').forEach(p => {
-    p.classList.toggle('show', f === 'all' || p.dataset.series === f);
-  });
-}));
-
-document.getElementById('hamburger').addEventListener('click', () => {
-  document.getElementById('navLinks').classList.toggle('open');
-});
-document.querySelectorAll('.nav-links a').forEach(a => a.addEventListener('click', () => {
-  document.getElementById('navLinks').classList.remove('open');
-}));
-
-document.querySelectorAll('.faq-q').forEach(q => q.addEventListener('click', () => {
-  const item = q.parentElement;
-  const wasOpen = item.classList.contains('open');
-  document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
-  if (!wasOpen) item.classList.add('open');
-}));
-
-document.getElementById('inquiryForm').addEventListener('submit', e => {
-  e.preventDefault();
-  const name = document.getElementById('fname').value;
-  const email = document.getElementById('femail').value;
-  const style = document.getElementById('fstyle').value || 'General inquiry';
-  const qty = document.getElementById('fqty').value || '';
-  const country = document.getElementById('fcountry').value || '';
-  const tax = document.getElementById('ftax').selectedOptions[0].text;
-  const msg = document.getElementById('fmsg').value || '';
-  const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0AStyle: ${style}%0D%0AQuantity: ${qty}%0D%0ADestination: ${country}%0D%0ATax quote: ${tax}%0D%0A%0D%0A${msg}`;
-  window.location.href = `mailto:bridal@laingarments.com?subject=${encodeURIComponent('Bridal inquiry - ' + style)}&body=${body}`;
-});
-</script>
-</body>
-</html>
+        .hero-text h1 { font-family: var(--font-serif); font-size
