@@ -12,18 +12,16 @@
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     
-    <!-- 🚨 你的核心 SEO 标题，一字未动！ -->
+    <!-- 🚨 核心 SEO 标题，绝对没动 -->
     <title>Luxury Bridal Gowns | MOQ 1 Piece | Laien Bridal</title>
     <meta name="description" content="Laien Bridal: Ready-to-ship wedding gowns available from just 1 piece. Plus bespoke OEM/ODM manufacturing. French lace, hand-beading. Guangzhou, China.">
     <link rel="canonical" href="https://bridal.laingarments.com/">
 
-    <!-- 高级感字体组合 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
 
     <style>
-        /* ================= 大牌配色与全局排版 ================= */
         :root {
             --bg-main: #F9F8F6; 
             --text-dark: #0A0A0A; 
@@ -32,6 +30,7 @@
             --border-color: #EAEAEA;
             --font-serif: 'Cormorant Garamond', serif;
             --font-sans: 'Inter', sans-serif;
+            --wa-green: #25D366;
         }
 
         * { margin:0; padding:0; box-sizing:border-box; }
@@ -40,7 +39,7 @@
         img { display:block; max-width:100%; }
         a { text-decoration: none; color: inherit; }
 
-        /* ================= 顶部导航栏 ================= */
+        /* 顶部导航 */
         nav { display: flex; justify-content: space-between; align-items: center; padding: 25px 5%; position: fixed; width: 100%; top: 0; z-index: 100; background: rgba(10, 10, 10, 0.6); backdrop-filter: blur(15px); transition: all 0.3s; }
         .logo { font-family: var(--font-serif); font-size: 24px; font-weight: 500; letter-spacing: 4px; color: #fff; text-transform: uppercase; }
         .nav-links { display: flex; align-items: center; gap: 40px; }
@@ -52,24 +51,49 @@
         .hamburger { display: none; background: none; border: none; cursor: pointer; }
         .hamburger span { display: block; width: 24px; height: 1px; background: #fff; margin: 6px 0; transition: .3s; }
 
-        /* ================= 全屏首屏 (自动裁掉水印) ================= */
+        /* ================= 全屏首屏 ================= */
         .hero { position: relative; height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #111; }
         
         .hero-img { 
             position: absolute; top: 0; left: 0; width: 100%; height: 100%; 
-            object-fit: cover; 
-            object-position: right center; 
-            transform: scale(1.15); 
-            opacity: 0.75; 
+            object-fit: cover; object-position: right center; transform: scale(1.15); opacity: 0.75; 
         }
         
-        .hero-content { position: relative; z-index: 3; color: #fff; max-width: 900px; padding: 0 20px; margin-top: 50px; }
+        .hero-content { position: relative; z-index: 3; color: #fff; max-width: 900px; padding: 0 20px; margin-top: 40px; }
         .hero-subtitle { font-size: 11px; text-transform: uppercase; letter-spacing: 5px; margin-bottom: 20px; display: block; color: #E0E0E0; }
-        .hero-content h1 { font-family: var(--font-serif); font-size: 72px; font-weight: 300; line-height: 1.1; margin-bottom: 30px; letter-spacing: 1px; }
-        .hero-content p { font-size: 14px; font-weight: 300; letter-spacing: 1.5px; margin-bottom: 40px; color: #E0E0E0; }
+        .hero-content h1 { font-family: var(--font-serif); font-size: 72px; font-weight: 300; line-height: 1.1; margin-bottom: 20px; letter-spacing: 1px; }
         
-        .btn { display: inline-block; padding: 18px 45px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; transition: all 0.4s; cursor: pointer; background: #fff; color: var(--text-dark); border: 1px solid #fff; }
-        .btn:hover { background: transparent; color: #fff; }
+        /* 🚨 新增：醒目的物流包税横幅 */
+        .shipping-banner {
+            display: inline-flex;
+            flex-direction: column;
+            gap: 5px;
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255,255,255,0.3);
+            padding: 15px 40px;
+            border-radius: 4px;
+            margin-bottom: 35px;
+            backdrop-filter: blur(5px);
+        }
+        .shipping-banner strong {
+            font-size: 16px;
+            letter-spacing: 1.5px;
+            color: #F7E3A1; /* 金灿灿的颜色 */
+            text-transform: uppercase;
+        }
+        .shipping-banner span {
+            font-size: 13px;
+            letter-spacing: 1px;
+            color: #E0E0E0;
+        }
+        
+        .hero-btns { display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; }
+        .btn { display: inline-flex; align-items: center; justify-content: center; padding: 16px 35px; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; transition: all 0.4s; cursor: pointer; border: 1px solid transparent; }
+        
+        .btn-wa { background: var(--wa-green); color: #fff; border-color: var(--wa-green); font-weight: 500; }
+        .btn-wa:hover { background: #1eb856; border-color: #1eb856; }
+        .btn-explore { background: transparent; color: #fff; border-color: #fff; }
+        .btn-explore:hover { background: #fff; color: var(--text-dark); }
 
         /* ================= 产品展示区 ================= */
         .section-header { text-align: center; padding: 120px 20px 80px; }
@@ -79,7 +103,7 @@
         .collection { padding: 0 5% 120px; max-width: 1600px; margin: 0 auto; }
         .filters { display: flex; justify-content: center; gap: 30px; margin-bottom: 60px; }
         .filter { background: transparent; border: none; color: var(--text-mid); font-size: 11px; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: 0.3s; padding-bottom: 5px; border-bottom: 1px solid transparent; }
-        .filter:hover, .filter.active { color: var(--text-dark); border-bottom-color: var(--text-dark); }
+        .filter.active { color: var(--text-dark); border-bottom-color: var(--text-dark); }
         
         .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 60px 40px; }
         .product { display: none; flex-direction: column; cursor: pointer; }
@@ -98,7 +122,7 @@
         .product:hover .hover-action { opacity: 1; }
         .hover-action span { color: #fff; border: 1px solid #fff; padding: 12px 30px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
 
-        /* ================= 品牌故事区 (自动裁掉水印) ================= */
+        /* ================= 品牌故事区 ================= */
         .about { padding: 120px 5%; background: #fff; }
         .about-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
         .about-text h3 { font-family: var(--font-serif); font-size: 40px; font-weight: 400; margin-bottom: 25px; }
@@ -115,8 +139,32 @@
         .form-wrap input:focus, .form-wrap textarea:focus { border-bottom-color: var(--text-dark); }
         .form-wrap label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-mid); display: block; margin-bottom: 5px;}
 
-        footer { background: var(--text-dark); color: #fff; padding: 60px 20px; text-align: center; font-size: 11px; letter-spacing: 1px; }
-        footer a { color: #aaa; transition: 0.3s; }
+        /* ================= 🚨 大牌感 Footer (更新) ================= */
+        footer { background: var(--text-dark); color: #fff; padding: 80px 5% 40px; font-size: 12px; letter-spacing: 1px; }
+        .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; text-align: center; }
+        .footer-col h4 { font-family: var(--font-serif); font-size: 20px; margin-bottom: 20px; color: #fff; }
+        .footer-col p { color: #aaa; margin-bottom: 10px; line-height: 1.8; }
+        .footer-bottom { text-align: center; margin-top: 60px; padding-top: 20px; border-top: 1px solid #333; color: #777; font-size: 11px; }
+
+        /* ================= 🚨 悬浮 WhatsApp 按钮 ================= */
+        .wa-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            background: var(--wa-green);
+            color: white;
+            border-radius: 50px;
+            display: flex;
+            align-items: center;
+            padding: 12px 20px;
+            gap: 10px;
+            box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+            z-index: 9999;
+            font-weight: 500;
+            transition: all 0.3s;
+        }
+        .wa-float:hover { transform: translateY(-3px); background: #1eb856; }
+        .wa-float svg { width: 24px; height: 24px; fill: white; }
 
         #lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:99999; align-items:center; justify-content:center; }
         #lightbox.active { display:flex; }
@@ -124,14 +172,22 @@
         .lb-close { position:absolute; top:30px; right:40px; color:#fff; font-size:40px; cursor:pointer; background:none; border:none; }
 
         @media (max-width: 768px) {
-            .hero-content h1 { font-size: 46px; }
+            .hero-content h1 { font-size: 40px; }
+            .shipping-banner { padding: 10px 20px; }
+            .shipping-banner strong { font-size: 13px; }
+            .shipping-banner span { font-size: 11px; }
+            .hero-btns { flex-direction: column; width: 100%; max-width: 300px; margin: 0 auto; }
+            .btn { width: 100%; }
             .products { grid-template-columns: 1fr; gap: 40px; }
             .about-inner { grid-template-columns: 1fr; gap: 40px; }
             .form-row { grid-template-columns: 1fr; gap: 0; }
+            .footer-inner { grid-template-columns: 1fr; gap: 30px; }
             nav { padding: 15px 20px; background: rgba(10,10,10,0.85); }
             .hamburger { display: block; }
             .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #111; flex-direction: column; padding: 20px; border-bottom: 1px solid #333; gap: 20px; }
             .nav-links.open { display: flex; }
+            .wa-float { bottom: 20px; right: 20px; padding: 10px 15px; }
+            .wa-float span { display: none; } /* 手机端只显示图标，不显示文字 */
         }
     </style>
 </head>
@@ -147,30 +203,38 @@
     </div>
 </nav>
 
-<!-- 首屏大图 -->
 <section class="hero">
-    <!-- 建议用最贵的那款做门面 -->
     <img src="L-001.jpg" alt="Luxury Bridal Gowns" class="hero-img">
     <div class="hero-content">
         <span class="hero-subtitle">The 2026 Collection</span>
         <h1>Timeless Elegance<br>For The Modern Bride</h1>
-        <p>Discover our latest ready-to-ship luxury bridal gowns. Minimum order: 1 piece.</p>
-        <a href="#collection" class="btn">Explore Collection</a>
+        
+        <!-- 🚨 新增：醒目的双清包税横幅 -->
+        <div class="shipping-banner">
+            <strong>Global Door-to-Door Delivery</strong>
+            <span>Double Clearance · Tax Included for Select Countries</span>
+            <span>Contact us for details</span>
+        </div>
+
+        <div class="hero-btns">
+            <a href="https://wa.me/8617551350093" target="_blank" class="btn btn-wa">
+                <svg style="width:20px; height:20px; margin-right:8px; fill:currentColor;" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.705 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                Chat on WhatsApp
+            </a>
+            <a href="#collection" class="btn btn-explore">Explore Collection</a>
+        </div>
     </div>
 </section>
 
-<!-- 产品展示区 -->
 <section id="collection" class="collection">
     <div class="section-header">
         <h2 class="section-title">The Atelier Collection</h2>
         <p class="section-sub">Ready to Ship · MOQ 1 Piece · Customizable</p>
     </div>
-    
     <div class="filters" id="filters"></div>
     <div class="products" id="products"></div>
 </section>
 
-<!-- 品牌故事区 -->
 <section id="about" class="about">
     <div class="about-inner">
         <div class="about-img-box">
@@ -185,7 +249,6 @@
     </div>
 </section>
 
-<!-- 询盘表单 -->
 <section id="contact" class="contact">
     <div class="section-header">
         <h2 class="section-title">Inquire Now</h2>
@@ -206,9 +269,36 @@
     </form>
 </section>
 
+<!-- 🚨 更新后的高大上底部 Footer -->
 <footer>
-    <p>&copy; 2026 Laien Bridal. Guangzhou, China. &nbsp;·&nbsp; <a href="mailto:bridal@laingarments.com">bridal@laingarments.com</a></p>
+    <div class="footer-inner">
+        <div class="footer-col">
+            <h4>Laien Bridal</h4>
+            <p>Premier wedding gown manufacturer based in Guangzhou, China.</p>
+            <p>Bespoke OEM/ODM & Ready-to-Ship Collection.</p>
+        </div>
+        <div class="footer-col">
+            <h4>Shipping & Taxes</h4>
+            <p>Global Door-to-Door Delivery</p>
+            <p>Double Clearance Available</p>
+            <p>Tax Included for Select Countries</p>
+        </div>
+        <div class="footer-col">
+            <h4>Contact Us</h4>
+            <p>WhatsApp: +86 175 5135 0093</p>
+            <p>Email: <a href="mailto:bridal@laingarments.com">bridal@laingarments.com</a></p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Laien Bridal. All Rights Reserved.</p>
+    </div>
 </footer>
+
+<!-- 🚨 右下角悬浮 WhatsApp 按钮 -->
+<a href="https://wa.me/8617551350093" target="_blank" class="wa-float">
+    <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.705 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    <span>Chat with Us</span>
+</a>
 
 <div id="lightbox">
     <button class="lb-close" onclick="closeLightbox()">&times;</button>
@@ -216,9 +306,6 @@
 </div>
 
 <script>
-// ==============================================================
-// 🚨 你的 11 个款式和价格已全部对应好
-// ==============================================================
 const STYLES = [
   { code: 'L-001', name: 'Premium Bridal Gown', tags: 'Luxury Collection', price: '$399.00 USD', series: 'collection', imgs: 1 },
   { code: 'SU-01', name: 'Satin Ball Gown', tags: 'Ready to Ship', price: '$190.00 USD', series: 'collection', imgs: 1 },
@@ -234,10 +321,7 @@ const STYLES = [
   { code: 'SU-11', name: 'Lace Sleeve Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 }
 ];
 
-const FILTERS = [
-  ['all','All Collection']
-];
-
+const FILTERS = [ ['all','All Collection'] ];
 const productsEl = document.getElementById('products');
 
 productsEl.innerHTML = STYLES.map(s => {
@@ -256,16 +340,7 @@ productsEl.innerHTML = STYLES.map(s => {
 }).join('');
 
 document.getElementById('filters').innerHTML = FILTERS.map((f,i) =>
-  `<button class="filter ${i===0?'active':''}" data-filter="${f[0]}">${f[1]}</button>`).join('');
-
-document.querySelectorAll('.filter').forEach(btn => btn.addEventListener('click', () => {
-  document.querySelectorAll('.filter').forEach(b => b.classList.remove('active'));
-  btn.classList.add('active');
-  const f = btn.dataset.filter;
-  document.querySelectorAll('.product').forEach(p => {
-    p.classList.toggle('show', f === 'all' || p.dataset.series === f);
-  });
-}));
+  `<button class="filter active" data-filter="${f[0]}">${f[1]}</button>`).join('');
 
 document.getElementById('hamburger').addEventListener('click', () => {
   document.getElementById('navLinks').classList.toggle('open');
