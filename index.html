@@ -11,11 +11,13 @@
     </script>
 
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- 🚨 你的核心 SEO 标题，一字未动！ -->
     <title>Luxury Bridal Gowns | MOQ 1 Piece | Laien Bridal</title>
     <meta name="description" content="Laien Bridal: Ready-to-ship wedding gowns available from just 1 piece. Plus bespoke OEM/ODM manufacturing. French lace, hand-beading. Guangzhou, China.">
     <link rel="canonical" href="https://bridal.laingarments.com/">
 
-    <!-- 高级感字体组合：Cormorant Garamond (优雅衬线) + Inter (极简无衬线) -->
+    <!-- 高级感字体组合 -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,400&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
@@ -23,11 +25,10 @@
     <style>
         /* ================= 大牌配色与全局排版 ================= */
         :root {
-            --bg-main: #F9F8F6; /* 珍珠白/米灰底色，比纯白更显高级 */
-            --text-dark: #0A0A0A; /* 极深的炭黑 */
+            --bg-main: #F9F8F6; 
+            --text-dark: #0A0A0A; 
             --text-mid: #666666;
             --text-light: #999999;
-            --accent-gold: #A68A64; /* 暗金色 */
             --border-color: #EAEAEA;
             --font-serif: 'Cormorant Garamond', serif;
             --font-sans: 'Inter', sans-serif;
@@ -39,101 +40,97 @@
         img { display:block; max-width:100%; }
         a { text-decoration: none; color: inherit; }
 
-        /* ================= 顶部毛玻璃导航 ================= */
-        nav { display: flex; justify-content: space-between; align-items: center; padding: 20px 5%; position: fixed; width: 100%; top: 0; z-index: 100; background: rgba(249, 248, 246, 0.85); backdrop-filter: blur(15px); transition: all 0.3s; }
-        .logo { font-family: var(--font-serif); font-size: 26px; font-weight: 500; letter-spacing: 3px; color: var(--text-dark); text-transform: uppercase; }
+        /* ================= 顶部导航栏 ================= */
+        nav { display: flex; justify-content: space-between; align-items: center; padding: 25px 5%; position: fixed; width: 100%; top: 0; z-index: 100; background: rgba(10, 10, 10, 0.6); backdrop-filter: blur(15px); transition: all 0.3s; }
+        .logo { font-family: var(--font-serif); font-size: 24px; font-weight: 500; letter-spacing: 4px; color: #fff; text-transform: uppercase; }
         .nav-links { display: flex; align-items: center; gap: 40px; }
-        .nav-links a { color: var(--text-mid); font-size: 11px; text-transform: uppercase; letter-spacing: 2px; font-weight: 400; transition: color 0.3s; }
-        .nav-links a:hover { color: var(--text-dark); }
-        .nav-cta { border: 1px solid var(--text-dark); padding: 10px 24px; color: var(--text-dark); transition: all 0.3s; }
-        .nav-cta:hover { background: var(--text-dark); color: var(--bg-main); }
+        .nav-links a { color: rgba(255,255,255,0.8); font-size: 11px; text-transform: uppercase; letter-spacing: 2px; transition: color 0.3s; }
+        .nav-links a:hover { color: #fff; }
+        .nav-cta { border: 1px solid #fff; padding: 10px 24px; color: #fff; transition: all 0.3s; }
+        .nav-cta:hover { background: #fff; color: var(--text-dark); }
         
         .hamburger { display: none; background: none; border: none; cursor: pointer; }
-        .hamburger span { display: block; width: 24px; height: 1px; background: var(--text-dark); margin: 6px 0; transition: .3s; }
+        .hamburger span { display: block; width: 24px; height: 1px; background: #fff; margin: 6px 0; transition: .3s; }
 
-        /* ================= 全屏海报首屏 (Hero) ================= */
-        .hero { position: relative; height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; }
-        .hero-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
-        /* 暗色遮罩，让白色文字在图片上更清晰 */
-        .hero::after { content: ''; position: absolute; inset: 0; background: rgba(0,0,0,0.3); z-index: 2; }
+        /* ================= 全屏首屏 (自动裁掉水印) ================= */
+        .hero { position: relative; height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #111; }
         
-        .hero-content { position: relative; z-index: 3; color: #fff; max-width: 800px; padding: 0 20px; }
-        .hero-subtitle { font-size: 12px; text-transform: uppercase; letter-spacing: 4px; margin-bottom: 20px; display: block; }
+        .hero-img { 
+            position: absolute; top: 0; left: 0; width: 100%; height: 100%; 
+            object-fit: cover; 
+            object-position: right center; 
+            transform: scale(1.15); 
+            opacity: 0.75; 
+        }
+        
+        .hero-content { position: relative; z-index: 3; color: #fff; max-width: 900px; padding: 0 20px; margin-top: 50px; }
+        .hero-subtitle { font-size: 11px; text-transform: uppercase; letter-spacing: 5px; margin-bottom: 20px; display: block; color: #E0E0E0; }
         .hero-content h1 { font-family: var(--font-serif); font-size: 72px; font-weight: 300; line-height: 1.1; margin-bottom: 30px; letter-spacing: 1px; }
-        .hero-content p { font-size: 14px; font-weight: 300; letter-spacing: 1px; margin-bottom: 40px; }
+        .hero-content p { font-size: 14px; font-weight: 300; letter-spacing: 1.5px; margin-bottom: 40px; color: #E0E0E0; }
         
-        .btn { display: inline-block; padding: 16px 40px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; font-weight: 400; transition: all 0.4s; cursor: pointer; }
-        .btn-light { background: #fff; color: var(--text-dark); border: 1px solid #fff; }
-        .btn-light:hover { background: transparent; color: #fff; }
-        .btn-dark { background: var(--text-dark); color: #fff; border: 1px solid var(--text-dark); }
-        .btn-dark:hover { background: transparent; color: var(--text-dark); }
+        .btn { display: inline-block; padding: 18px 45px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; transition: all 0.4s; cursor: pointer; background: #fff; color: var(--text-dark); border: 1px solid #fff; }
+        .btn:hover { background: transparent; color: #fff; }
 
-        /* ================= 极简标题与留白 ================= */
+        /* ================= 产品展示区 ================= */
         .section-header { text-align: center; padding: 120px 20px 80px; }
         .section-title { font-family: var(--font-serif); font-size: 42px; font-weight: 400; color: var(--text-dark); margin-bottom: 15px; letter-spacing: 1px; }
-        .section-sub { font-size: 12px; color: var(--text-mid); letter-spacing: 2px; text-transform: uppercase; }
+        .section-sub { font-size: 11px; color: var(--text-mid); letter-spacing: 2px; text-transform: uppercase; }
 
-        /* ================= 产品展示区（大牌杂志风） ================= */
         .collection { padding: 0 5% 120px; max-width: 1600px; margin: 0 auto; }
         .filters { display: flex; justify-content: center; gap: 30px; margin-bottom: 60px; }
-        .filter { background: transparent; border: none; color: var(--text-light); font-size: 11px; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: 0.3s; border-bottom: 1px solid transparent; padding-bottom: 5px;}
+        .filter { background: transparent; border: none; color: var(--text-mid); font-size: 11px; text-transform: uppercase; letter-spacing: 2px; cursor: pointer; transition: 0.3s; padding-bottom: 5px; border-bottom: 1px solid transparent; }
         .filter:hover, .filter.active { color: var(--text-dark); border-bottom-color: var(--text-dark); }
         
-        .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 60px 30px; }
-        
-        .product { display: none; flex-direction: column; cursor: pointer; group; }
+        .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(400px, 1fr)); gap: 60px 40px; }
+        .product { display: none; flex-direction: column; cursor: pointer; }
         .product.show { display: flex; }
         
         .product-img { position: relative; overflow: hidden; background: #EFEFEF; margin-bottom: 20px; aspect-ratio: 3/4; }
-        .product-img img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.8s ease; }
-        .product:hover .product-img img { transform: scale(1.05); }
+        .product-img img { width: 100%; height: 100%; object-fit: cover; object-position: right center; transform: scale(1.1); transition: transform 0.8s ease; }
+        .product:hover .product-img img { transform: scale(1.15); }
         
         .product-info { text-align: center; padding: 0 10px; }
         .product-info h3 { font-family: var(--font-serif); font-size: 22px; font-weight: 500; margin-bottom: 5px; }
-        .product-info p { font-size: 13px; color: var(--text-light); margin-bottom: 10px; }
+        .product-info .price { font-family: var(--font-sans); font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 5px; }
+        .product-info p { font-size: 12px; color: var(--text-mid); margin-bottom: 10px; }
         
-        /* 悬停时显示的操作提示 */
-        .hover-action { position: absolute; inset: 0; background: rgba(0,0,0,0.4); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s; z-index: 2;}
+        .hover-action { position: absolute; inset: 0; background: rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s; z-index: 2;}
         .product:hover .hover-action { opacity: 1; }
-        .hover-action span { color: #fff; border: 1px solid #fff; padding: 12px 24px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
+        .hover-action span { color: #fff; border: 1px solid #fff; padding: 12px 30px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
 
-        /* ================= 关于我们（交错排版） ================= */
+        /* ================= 品牌故事区 (自动裁掉水印) ================= */
         .about { padding: 120px 5%; background: #fff; }
         .about-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
         .about-text h3 { font-family: var(--font-serif); font-size: 40px; font-weight: 400; margin-bottom: 25px; }
         .about-text p { font-size: 14px; color: var(--text-mid); margin-bottom: 20px; line-height: 1.8; }
-        .about-img { width: 100%; aspect-ratio: 4/5; object-fit: cover; }
+        
+        .about-img-box { width: 100%; aspect-ratio: 4/5; overflow: hidden; position: relative; }
+        .about-img { width: 100%; height: 100%; object-fit: cover; object-position: right center; transform: scale(1.15); }
 
-        /* ================= 极简联系表单 ================= */
+        /* ================= 联系表单区 ================= */
         .contact { padding: 120px 5%; text-align: center; background: var(--bg-main); }
         .form-wrap { max-width: 600px; margin: 0 auto; text-align: left; }
         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
         .form-wrap input, .form-wrap textarea { width: 100%; padding: 15px 0; border: none; border-bottom: 1px solid var(--border-color); background: transparent; font-family: var(--font-sans); font-size: 13px; color: var(--text-dark); margin-bottom: 25px; outline: none; transition: border 0.3s; }
         .form-wrap input:focus, .form-wrap textarea:focus { border-bottom-color: var(--text-dark); }
-        .form-wrap label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-light); display: block; margin-bottom: 5px;}
+        .form-wrap label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-mid); display: block; margin-bottom: 5px;}
 
-        /* ================= 底部 ================= */
         footer { background: var(--text-dark); color: #fff; padding: 60px 20px; text-align: center; font-size: 11px; letter-spacing: 1px; }
         footer a { color: #aaa; transition: 0.3s; }
-        footer a:hover { color: #fff; }
 
-        /* ================= 看图 Lightbox ================= */
-        #lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:99999; align-items:center; justify-content:center; flex-direction:column; }
+        #lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:99999; align-items:center; justify-content:center; }
         #lightbox.active { display:flex; }
         #lbImg { max-width:90vw; max-height:85vh; object-fit:contain; }
         .lb-close { position:absolute; top:30px; right:40px; color:#fff; font-size:40px; cursor:pointer; background:none; border:none; }
-        .lb-nav { position:absolute; top:50%; transform:translateY(-50%); color:#fff; font-size:40px; cursor:pointer; background:none; border:none; padding:20px; }
-        .lb-prev { left:20px; }
-        .lb-next { right:20px; }
 
         @media (max-width: 768px) {
             .hero-content h1 { font-size: 46px; }
-            .products { grid-template-columns: 1fr; }
-            .about-inner { grid-template-columns: 1fr; }
+            .products { grid-template-columns: 1fr; gap: 40px; }
+            .about-inner { grid-template-columns: 1fr; gap: 40px; }
             .form-row { grid-template-columns: 1fr; gap: 0; }
-            nav { padding: 15px 20px; }
+            nav { padding: 15px 20px; background: rgba(10,10,10,0.85); }
             .hamburger { display: block; }
-            .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: var(--bg-main); flex-direction: column; padding: 20px; border-bottom: 1px solid var(--border-color); gap: 20px; }
+            .nav-links { display: none; position: absolute; top: 100%; left: 0; width: 100%; background: #111; flex-direction: column; padding: 20px; border-bottom: 1px solid #333; gap: 20px; }
             .nav-links.open { display: flex; }
         }
     </style>
@@ -150,15 +147,15 @@
     </div>
 </nav>
 
-<!-- 全屏视觉海报区 -->
+<!-- 首屏大图 -->
 <section class="hero">
-    <!-- 替换成你最满意的一张婚纱大片 -->
-    <img src="L6002-1.jpg" alt="Luxury Bridal Gowns" class="hero-img">
+    <!-- 建议用最贵的那款做门面 -->
+    <img src="L-001.jpg" alt="Luxury Bridal Gowns" class="hero-img">
     <div class="hero-content">
         <span class="hero-subtitle">The 2026 Collection</span>
         <h1>Timeless Elegance<br>For The Modern Bride</h1>
         <p>Discover our latest ready-to-ship luxury bridal gowns. Minimum order: 1 piece.</p>
-        <a href="#collection" class="btn btn-light">Explore Collection</a>
+        <a href="#collection" class="btn">Explore Collection</a>
     </div>
 </section>
 
@@ -173,20 +170,22 @@
     <div class="products" id="products"></div>
 </section>
 
-<!-- 品牌介绍区 -->
+<!-- 品牌故事区 -->
 <section id="about" class="about">
     <div class="about-inner">
-        <img src="J65025-1.jpg" alt="Craftsmanship" class="about-img">
+        <div class="about-img-box">
+            <img src="SU-02.jpg" alt="Craftsmanship" class="about-img">
+        </div>
         <div class="about-text">
             <h3>Masterful Craftsmanship</h3>
             <p>Laien Bridal is a premier wedding gown manufacturer based in Guangzhou, China. We serve bridal boutiques, designers, and retailers worldwide.</p>
             <p>Combining traditional handwork with modern pattern-making, we offer bespoke OEM/ODM manufacturing and a stunning ready-to-wear collection. From French lace to hand-beaded details, every gown is crafted to perfection.</p>
-            <a href="#contact" class="btn btn-dark" style="margin-top: 20px;">Start Your Collection</a>
+            <a href="#contact" class="btn" style="margin-top: 20px; background: var(--text-dark); color: #fff; border-color: var(--text-dark);">Start Your Collection</a>
         </div>
     </div>
 </section>
 
-<!-- 询盘表单区 -->
+<!-- 询盘表单 -->
 <section id="contact" class="contact">
     <div class="section-header">
         <h2 class="section-title">Inquire Now</h2>
@@ -198,12 +197,12 @@
             <div><label>Email</label><input id="femail" type="email" required placeholder="jane@store.com"></div>
         </div>
         <div class="form-row">
-            <div><label>Style Number</label><input id="fstyle" placeholder="e.g. NEW01"></div>
+            <div><label>Style Number</label><input id="fstyle" placeholder="e.g. L-001"></div>
             <div><label>Quantity</label><input id="fqty" placeholder="e.g. 1 pc"></div>
         </div>
         <label>Message</label>
         <textarea id="fmsg" placeholder="Tell us what you need..." style="height: 100px;"></textarea>
-        <button type="submit" class="btn btn-dark" style="width:100%; border:none;">Send Inquiry</button>
+        <button type="submit" class="btn" style="width:100%; background: var(--text-dark); color: #fff; border-color: var(--text-dark);">Send Inquiry</button>
     </form>
 </section>
 
@@ -211,60 +210,46 @@
     <p>&copy; 2026 Laien Bridal. Guangzhou, China. &nbsp;·&nbsp; <a href="mailto:bridal@laingarments.com">bridal@laingarments.com</a></p>
 </footer>
 
-<!-- 全屏看图 -->
 <div id="lightbox">
     <button class="lb-close" onclick="closeLightbox()">&times;</button>
-    <button class="lb-nav lb-prev" onclick="lbNav(-1)">&#10094;</button>
     <img id="lbImg" src="" alt="">
-    <button class="lb-nav lb-next" onclick="lbNav(1)">&#10095;</button>
 </div>
 
 <script>
 // ==============================================================
-// 🚨 替换区：这里填入你的新款婚纱
+// 🚨 你的 11 个款式和价格已全部对应好
 // ==============================================================
 const STYLES = [
-  {
-    code: 'NEW01', 
-    name: 'Satin Mermaid Gown', 
-    tags: 'Premium Satin', 
-    series: 'mermaid', 
-    imgs: 2 
-  },
-  {
-    code: 'NEW02', 
-    name: 'Lace A-Line Gown', 
-    tags: 'French Lace', 
-    series: 'aline', 
-    imgs: 1 
-  }
+  { code: 'L-001', name: 'Premium Bridal Gown', tags: 'Luxury Collection', price: '$399.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-01', name: 'Satin Ball Gown', tags: 'Ready to Ship', price: '$190.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-02', name: 'Lace Mermaid Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-03', name: 'Off-Shoulder Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-04', name: 'Sweetheart A-Line', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-05', name: 'Strapless Ball Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-06', name: 'Backless Wedding Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-07', name: 'Classic Lace Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-08', name: 'Tulle Princess Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-09', name: 'V-Neck Bridal Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-10', name: 'Minimalist Satin Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
+  { code: 'SU-11', name: 'Lace Sleeve Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 }
 ];
 
-// 分类按钮配置
 const FILTERS = [
-  ['all','All Collection'],
-  ['mermaid','Mermaid'],
-  ['aline','A-Line']
+  ['all','All Collection']
 ];
-// ==============================================================
 
-const waText = code => encodeURIComponent('Hi, I am interested in style ' + code + '. Please confirm availability and shipping.');
 const productsEl = document.getElementById('products');
 
 productsEl.innerHTML = STYLES.map(s => {
-  const imgs = s.imgs > 1
-    ? `<img src="${s.code}-1.jpg" alt="${s.name}" loading="lazy">`
-    : `<img src="${s.code}-1.jpg" alt="${s.name}" loading="lazy">`;
   return `
   <article class="product show" data-series="${s.series}" data-code="${s.code}">
     <div class="product-img">
-      ${imgs}
-      <div class="hover-action">
-        <span>Quick View</span>
-      </div>
+      <img src="${s.code}.jpg" alt="${s.name}" loading="lazy">
+      <div class="hover-action"><span>Quick View</span></div>
     </div>
     <div class="product-info">
       <h3>${s.name}</h3>
+      <div class="price">${s.price}</div>
       <p>${s.tags} · MOQ 1 pc</p>
     </div>
   </article>`;
@@ -286,49 +271,22 @@ document.getElementById('hamburger').addEventListener('click', () => {
   document.getElementById('navLinks').classList.toggle('open');
 });
 
-// 看图功能
-let lbImgs = [];
-let lbIndex = 0;
-function openLightbox(imgs, index = 0) {
-  lbImgs = imgs; lbIndex = index;
-  updateLightbox();
+function openLightbox(src) {
+  document.getElementById('lbImg').src = src;
   document.getElementById('lightbox').classList.add('active');
   document.body.style.overflow = 'hidden';
-}
-function updateLightbox() {
-  const img = document.getElementById('lbImg');
-  const prev = document.querySelector('.lb-prev');
-  const next = document.querySelector('.lb-next');
-  if (!lbImgs.length) return;
-  img.src = lbImgs[lbIndex].src;
-  const showNav = lbImgs.length > 1;
-  prev.style.display = showNav ? 'block' : 'none';
-  next.style.display = showNav ? 'block' : 'none';
 }
 function closeLightbox() {
   document.getElementById('lightbox').classList.remove('active');
   document.body.style.overflow = '';
 }
-function lbNav(dir) {
-  if (lbImgs.length <= 1) return;
-  lbIndex = (lbIndex + dir + lbImgs.length) % lbImgs.length;
-  updateLightbox();
-}
-
 document.querySelectorAll('.product-img').forEach(wrap => {
   wrap.addEventListener('click', (e) => {
     const code = wrap.closest('.product').dataset.code;
-    const style = STYLES.find(x => x.code === code);
-    if (!style) return;
-    const imgs = [];
-    for (let i = 1; i <= style.imgs; i++) {
-      imgs.push({ src: `${code}-${i}.jpg` });
-    }
-    openLightbox(imgs, 0);
+    openLightbox(`${code}.jpg`);
   });
 });
 
-// 表单提交
 document.getElementById('inquiryForm').addEventListener('submit', e => {
   e.preventDefault();
   const name = document.getElementById('fname').value;
