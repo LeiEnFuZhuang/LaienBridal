@@ -303,7 +303,8 @@
         <div class="footer-col">
             <h4>Contact Us</h4>
             <p>WhatsApp: +86 175 5135 0093</p>
-            <p>Email: <a href="mailto:bridal@laingarments.com">bridal@laingarments.com</a></p>
+            <!-- ✅ 邮箱已替换为 shawnlin@laingarments.com -->
+            <p>Email: <a href="mailto:shawnlin@laingarments.com">shawnlin@laingarments.com</a></p>
             <!-- 底部评价页链接 -->
             <p><a href="reviews.html" style="color: #C5A059; text-decoration: underline;">Client Reviews</a></p>
         </div>
@@ -392,7 +393,8 @@ document.getElementById('inquiryForm').addEventListener('submit', e => {
   const style = document.getElementById('fstyle').value || 'General';
   const msg = document.getElementById('fmsg').value || '';
   const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0AStyle: ${style}%0D%0A%0D%0A${msg}`;
-  window.location.href = `mailto:bridal@laingarments.com?subject=Inquiry - ${style}&body=${body}`;
+  // ✅ 表单提交邮箱已替换为 shawnlin@laingarments.com
+  window.location.href = `mailto:shawnlin@laingarments.com?subject=Inquiry - ${style}&body=${body}`;
 });
 </script>
 </body>
