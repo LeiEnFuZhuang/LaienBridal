@@ -36,7 +36,7 @@
         * { margin:0; padding:0; box-sizing:border-box; }
         html { scroll-behavior:smooth; }
         body { font-family: var(--font-sans); background: var(--bg-main); color: var(--text-dark); line-height: 1.6; -webkit-font-smoothing: antialiased; }
-        img { display:block; max-width:100%; }
+        img { display:block; max-width:100%; height:auto; }
         a { text-decoration: none; color: inherit; }
 
         /* 顶部导航 */
@@ -54,8 +54,8 @@
         /* ================= 全屏首屏 ================= */
         .hero { position: relative; height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #111; }
         
-        /* 自动放大裁切防伪技术 */
-        .hero-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; transform: scale(1.15); opacity: 0.75; }
+        /* 去掉 transform 缩放，提升渲染性能 */
+        .hero-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; opacity: 0.75; }
         
         .hero-content { position: relative; z-index: 3; color: #fff; max-width: 900px; padding: 0 20px; margin-top: 40px; }
         .hero-subtitle { font-size: 11px; text-transform: uppercase; letter-spacing: 5px; margin-bottom: 20px; display: block; color: #E0E0E0; }
@@ -100,9 +100,10 @@
         .product { display: none; flex-direction: column; cursor: pointer; }
         .product.show { display: flex; }
         
+        /* 去掉产品图 transform 缩放 */
         .product-img { position: relative; overflow: hidden; background: #EFEFEF; margin-bottom: 20px; aspect-ratio: 3/4; }
-        .product-img img { width: 100%; height: 100%; object-fit: cover; object-position: right center; transform: scale(1.1); transition: transform 0.8s ease; }
-        .product:hover .product-img img { transform: scale(1.15); }
+        .product-img img { width: 100%; height: 100%; object-fit: cover; object-position: right center; transition: transform 0.8s ease; }
+        .product:hover .product-img img { transform: scale(1.05); }
         
         .product-info { text-align: center; padding: 0 10px; }
         .product-info h3 { font-family: var(--font-serif); font-size: 22px; font-weight: 500; margin-bottom: 5px; }
@@ -139,7 +140,7 @@
         .about-text p { font-size: 14px; color: var(--text-mid); margin-bottom: 20px; line-height: 1.8; }
         
         .about-img-box { width: 100%; aspect-ratio: 4/5; overflow: hidden; position: relative; }
-        .about-img { width: 100%; height: 100%; object-fit: cover; object-position: right center; transform: scale(1.15); }
+        .about-img { width: 100%; height: 100%; object-fit: cover; object-position: right center; }
 
         /* ================= 联系表单区 ================= */
         .contact { padding: 120px 5%; text-align: center; background: var(--bg-main); }
@@ -199,23 +200,20 @@
     <div class="nav-links" id="navLinks">
         <a href="#collection">Collection</a>
         <a href="#about">Atelier</a>
-        <!-- 🚨 这里加上了 Reviews 链接！ -->
         <a href="reviews.html">Reviews</a>
         <a href="#contact" class="nav-cta">Inquire</a>
     </div>
 </nav>
 
 <section class="hero">
-    <!-- 你的首图，建议换成最吸睛的 DASHI-01 或 SHU-12 -->
-    <img src="SHU-12.jpg" alt="Luxury Bridal Gowns" class="hero-img">
+    <!-- ✅ 首屏图片加上 fetchpriority="high" 抢跑下载，加上宽高防抖动 -->
+    <img src="SHU-12.jpg" alt="Luxury Bridal Gowns" class="hero-img" fetchpriority="high" width="1920" height="1080">
     <div class="hero-content">
         <span class="hero-subtitle">The 2026 Collection</span>
         <h1>Timeless Elegance<br>For The Modern Bride</h1>
         
-        <!-- 地区 & OEM/ODM 生产信息 -->
         <p class="hero-location">Direct Factory in Panyu, Guangzhou · OEM / ODM Manufacturing</p>
         
-        <!-- 醒目的双清包税横幅 -->
         <div class="shipping-banner">
             <strong>Global Door-to-Door Delivery</strong>
             <span>Double Clearance · Tax Included for Select Countries</span>
@@ -247,14 +245,15 @@
         <p class="section-sub">Watch our latest craftsmanship</p>
     </div>
     <div class="video-container">
-        <iframe src="https://www.youtube.com/embed/C0P8A2UiQeM?rel=0&modestbranding=1" title="Laien Bridal Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        <iframe src="https://www.youtube.com/embed/C0P8A2UiQeM?rel=0&modestbranding=1" title="Laien Bridal Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen loading="lazy"></iframe>
     </div>
 </section>
 
 <section id="about" class="about">
     <div class="about-inner">
         <div class="about-img-box">
-            <img src="SU-02.jpg" alt="Craftsmanship" class="about-img">
+            <!-- ✅ 加上懒加载 -->
+            <img src="SU-02.jpg" alt="Craftsmanship" class="about-img" loading="lazy">
         </div>
         <div class="about-text">
             <h3>Masterful Craftsmanship</h3>
@@ -291,7 +290,6 @@
             <h4>Laien Bridal</h4>
             <p>Premier wedding gown manufacturer.</p>
             <p>Business Mode: OEM / ODM</p>
-            <!-- 生产地址 -->
             <p>Production Address: Panyu District, Guangzhou, China</p>
         </div>
         <div class="footer-col">
@@ -303,9 +301,7 @@
         <div class="footer-col">
             <h4>Contact Us</h4>
             <p>WhatsApp: +86 175 5135 0093</p>
-            <!-- ✅ 邮箱已替换为 shawnlin@laingarments.com -->
             <p>Email: <a href="mailto:shawnlin@laingarments.com">shawnlin@laingarments.com</a></p>
-            <!-- 底部评价页链接 -->
             <p><a href="reviews.html" style="color: #C5A059; text-decoration: underline;">Client Reviews</a></p>
         </div>
     </div>
@@ -325,9 +321,6 @@
 </div>
 
 <script>
-// ==============================================================
-// 🚨 你的全部款式（已更新新款及价格，排在最前面）
-// ==============================================================
 const STYLES = [
   { code: 'DASHI-01', name: 'Premium Lace Ball Gown', tags: 'Luxury Collection', price: '$399.00 USD', series: 'collection', imgs: 1 },
   { code: 'SHU-12', name: 'Elegant Red Bridal Gown', tags: 'Ready to Ship', price: '$299.00 USD', series: 'collection', imgs: 1 },
@@ -352,7 +345,7 @@ productsEl.innerHTML = STYLES.map(s => {
   return `
   <article class="product show" data-series="${s.series}" data-code="${s.code}">
     <div class="product-img">
-      <img src="${s.code}.jpg" alt="${s.name}" loading="lazy">
+      <img src="${s.code}.jpg" alt="${s.name}" loading="lazy" width="400" height="533">
       <div class="hover-action"><span>Quick View</span></div>
     </div>
     <div class="product-info">
@@ -391,9 +384,9 @@ document.getElementById('inquiryForm').addEventListener('submit', e => {
   const name = document.getElementById('fname').value;
   const email = document.getElementById('femail').value;
   const style = document.getElementById('fstyle').value || 'General';
+  const qty = document.getElementById('fqty').value || 'Not specified'; // 修复了漏掉的数量
   const msg = document.getElementById('fmsg').value || '';
-  const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0AStyle: ${style}%0D%0A%0D%0A${msg}`;
-  // ✅ 表单提交邮箱已替换为 shawnlin@laingarments.com
+  const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0AStyle: ${style}%0D%0AQuantity: ${qty}%0D%0A%0D%0A${msg}`;
   window.location.href = `mailto:shawnlin@laingarments.com?subject=Inquiry - ${style}&body=${body}`;
 });
 </script>
