@@ -39,7 +39,6 @@
         img { display:block; max-width:100%; height:auto; }
         a { text-decoration: none; color: inherit; }
 
-        /* 顶部导航 */
         nav { display: flex; justify-content: space-between; align-items: center; padding: 25px 5%; position: fixed; width: 100%; top: 0; z-index: 100; background: rgba(10, 10, 10, 0.6); backdrop-filter: blur(15px); transition: all 0.3s; }
         .logo { font-family: var(--font-serif); font-size: 24px; font-weight: 500; letter-spacing: 4px; color: #fff; text-transform: uppercase; }
         .nav-links { display: flex; align-items: center; gap: 40px; }
@@ -51,20 +50,13 @@
         .hamburger { display: none; background: none; border: none; cursor: pointer; }
         .hamburger span { display: block; width: 24px; height: 1px; background: #fff; margin: 6px 0; transition: .3s; }
 
-        /* ================= 全屏首屏 ================= */
         .hero { position: relative; height: 100vh; width: 100%; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden; background: #111; }
-        
-        /* 去掉 transform 缩放，提升渲染性能 */
         .hero-img { position: absolute; top: 0; left: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; opacity: 0.75; }
-        
         .hero-content { position: relative; z-index: 3; color: #fff; max-width: 900px; padding: 0 20px; margin-top: 40px; }
         .hero-subtitle { font-size: 11px; text-transform: uppercase; letter-spacing: 5px; margin-bottom: 20px; display: block; color: #E0E0E0; }
         .hero-content h1 { font-family: var(--font-serif); font-size: 72px; font-weight: 300; line-height: 1.1; margin-bottom: 15px; letter-spacing: 1px; }
-        
-        /* 生产地 & 业务模式 */
         .hero-location { font-size: 13px; letter-spacing: 2px; color: #F7E3A1; text-transform: uppercase; margin-bottom: 30px; font-weight: 500; }
 
-        /* 醒目的物流包税横幅 */
         .shipping-banner {
             display: inline-flex;
             flex-direction: column;
@@ -86,7 +78,6 @@
         .btn-explore { background: transparent; color: #fff; border-color: #fff; }
         .btn-explore:hover { background: #fff; color: var(--text-dark); }
 
-        /* ================= 产品展示区 ================= */
         .section-header { text-align: center; padding: 120px 20px 80px; }
         .section-title { font-family: var(--font-serif); font-size: 42px; font-weight: 400; color: var(--text-dark); margin-bottom: 15px; letter-spacing: 1px; }
         .section-sub { font-size: 11px; color: var(--text-mid); letter-spacing: 2px; text-transform: uppercase; }
@@ -100,21 +91,22 @@
         .product { display: none; flex-direction: column; cursor: pointer; }
         .product.show { display: flex; }
         
-        /* 去掉产品图 transform 缩放 */
         .product-img { position: relative; overflow: hidden; background: #EFEFEF; margin-bottom: 20px; aspect-ratio: 3/4; }
         .product-img img { width: 100%; height: 100%; object-fit: cover; object-position: right center; transition: transform 0.8s ease; }
         .product:hover .product-img img { transform: scale(1.05); }
         
         .product-info { text-align: center; padding: 0 10px; }
         .product-info h3 { font-family: var(--font-serif); font-size: 22px; font-weight: 500; margin-bottom: 5px; }
-        .product-info .price { font-family: var(--font-sans); font-size: 15px; font-weight: 500; color: var(--text-dark); margin-bottom: 5px; }
+        .product-info .inquiry-note { font-family: var(--font-sans); font-size: 13px; font-weight: 500; color: var(--text-dark); margin-bottom: 5px; }
         .product-info p { font-size: 12px; color: var(--text-mid); margin-bottom: 10px; }
         
         .hover-action { position: absolute; inset: 0; background: rgba(0,0,0,0.3); display: flex; align-items: center; justify-content: center; opacity: 0; transition: opacity 0.3s; z-index: 2;}
         .product:hover .hover-action { opacity: 1; }
         .hover-action span { color: #fff; border: 1px solid #fff; padding: 12px 30px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; }
 
-        /* ================= 视频展示区 ================= */
+        .wa-product-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; margin-top:8px; padding:10px 18px; background: var(--wa-green); color:#fff; font-size:11px; letter-spacing:1px; text-transform:uppercase; font-weight:500; transition:0.3s; border-radius:2px; }
+        .wa-product-btn:hover { background:#1eb856; }
+
         .video-section { padding: 0 5% 120px; text-align: center; background: var(--bg-main); }
         .video-container {
             width: 100%;
@@ -133,16 +125,13 @@
             border: none;
         }
 
-        /* ================= 品牌故事区 ================= */
         .about { padding: 120px 5%; background: #fff; }
         .about-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
         .about-text h3 { font-family: var(--font-serif); font-size: 40px; font-weight: 400; margin-bottom: 25px; }
         .about-text p { font-size: 14px; color: var(--text-mid); margin-bottom: 20px; line-height: 1.8; }
-        
         .about-img-box { width: 100%; aspect-ratio: 4/5; overflow: hidden; position: relative; }
         .about-img { width: 100%; height: 100%; object-fit: cover; object-position: right center; }
 
-        /* ================= 联系表单区 ================= */
         .contact { padding: 120px 5%; text-align: center; background: var(--bg-main); }
         .form-wrap { max-width: 600px; margin: 0 auto; text-align: left; }
         .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
@@ -150,7 +139,6 @@
         .form-wrap input:focus, .form-wrap textarea:focus { border-bottom-color: var(--text-dark); }
         .form-wrap label { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--text-mid); display: block; margin-bottom: 5px;}
 
-        /* ================= 底部 ================= */
         footer { background: var(--text-dark); color: #fff; padding: 80px 5% 40px; font-size: 12px; letter-spacing: 1px; }
         .footer-inner { max-width: 1200px; margin: 0 auto; display: grid; grid-template-columns: repeat(3, 1fr); gap: 40px; text-align: center; }
         .footer-col h4 { font-family: var(--font-serif); font-size: 20px; margin-bottom: 20px; color: #fff; }
@@ -158,17 +146,20 @@
         .footer-col a:hover { color: #fff; }
         .footer-bottom { text-align: center; margin-top: 60px; padding-top: 20px; border-top: 1px solid #333; color: #777; font-size: 11px; }
 
-        /* ================= 悬浮 WhatsApp ================= */
         .wa-float {
             position: fixed; bottom: 30px; right: 30px; background: var(--wa-green); color: white; border-radius: 50px; display: flex; align-items: center; padding: 12px 20px; gap: 10px; box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4); z-index: 9999; font-weight: 500; transition: all 0.3s;
         }
         .wa-float:hover { transform: translateY(-3px); background: #1eb856; }
         .wa-float svg { width: 24px; height: 24px; fill: white; }
 
-        #lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:99999; align-items:center; justify-content:center; }
+        #lightbox { display:none; position:fixed; inset:0; background:rgba(0,0,0,0.95); z-index:99999; align-items:center; justify-content:center; flex-direction:column; padding:20px; }
         #lightbox.active { display:flex; }
-        #lbImg { max-width:90vw; max-height:85vh; object-fit:contain; }
+        #lbImg { max-width:90vw; max-height:70vh; object-fit:contain; }
         .lb-close { position:absolute; top:30px; right:40px; color:#fff; font-size:40px; cursor:pointer; background:none; border:none; }
+        #lbInfo { color:#fff; text-align:center; margin-top:15px; max-width:700px; }
+        #lbInfo h3 { font-family: var(--font-serif); font-size:24px; margin-bottom:6px; }
+        #lbInfo p { font-size:13px; color:#ccc; margin-bottom:12px; }
+        .lb-wa-btn { display:inline-flex; align-items:center; justify-content:center; gap:8px; padding:12px 26px; background:var(--wa-green); color:#fff; font-size:12px; letter-spacing:1.5px; text-transform:uppercase; font-weight:600; }
 
         @media (max-width: 768px) {
             .hero-content h1 { font-size: 40px; }
@@ -206,7 +197,6 @@
 </nav>
 
 <section class="hero">
-    <!-- ✅ 首屏图片加上 fetchpriority="high" 抢跑下载，加上宽高防抖动 -->
     <img src="SHU-12.jpg" alt="Luxury Bridal Gowns" class="hero-img" fetchpriority="high" width="1920" height="1080">
     <div class="hero-content">
         <span class="hero-subtitle">The 2026 Collection</span>
@@ -221,7 +211,7 @@
         </div>
 
         <div class="hero-btns">
-            <a href="https://wa.me/8617551350093" target="_blank" class="btn btn-wa">
+            <a href="https://wa.me/8617551350093?text=Hi%2C%20I%20am%20interested%20in%20Laien%20Bridal%20gowns.%20Please%20send%20wholesale%20price%20and%20catalog." target="_blank" class="btn btn-wa" onclick="gtag('event','click_whatsapp',{location:'hero'});">
                 <svg style="width:20px; height:20px; margin-right:8px; fill:currentColor;" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.705 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
                 Chat on WhatsApp
             </a>
@@ -233,7 +223,7 @@
 <section id="collection" class="collection">
     <div class="section-header">
         <h2 class="section-title">The Atelier Collection</h2>
-        <p class="section-sub">Ready to Ship · MOQ 1 Piece · Customizable</p>
+        <p class="section-sub">Ready to Ship · MOQ 1 Piece Sample · Wholesale Price on Request</p>
     </div>
     <div class="filters" id="filters"></div>
     <div class="products" id="products"></div>
@@ -252,7 +242,6 @@
 <section id="about" class="about">
     <div class="about-inner">
         <div class="about-img-box">
-            <!-- ✅ 加上懒加载 -->
             <img src="SU-02.jpg" alt="Craftsmanship" class="about-img" loading="lazy">
         </div>
         <div class="about-text">
@@ -276,11 +265,12 @@
         </div>
         <div class="form-row">
             <div><label>Style Number</label><input id="fstyle" placeholder="e.g. DASHI-01"></div>
-            <div><label>Quantity</label><input id="fqty" placeholder="e.g. 1 pc"></div>
+            <div><label>Quantity</label><input id="fqty" placeholder="e.g. 1 pc / 20 pcs"></div>
         </div>
         <label>Message</label>
-        <textarea id="fmsg" placeholder="Tell us what you need..." style="height: 100px;"></textarea>
-        <button type="submit" class="btn" style="width:100%; background: var(--text-dark); color: #fff; border-color: var(--text-dark);">Send Inquiry</button>
+        <textarea id="fmsg" placeholder="Tell us what you need: wholesale price, shipping country, custom requirements..." style="height: 100px;"></textarea>
+        <button type="submit" class="btn" style="width:100%; background: var(--text-dark); color: #fff; border-color: var(--text-dark);">Send Inquiry via WhatsApp</button>
+        <p style="text-align:center;margin-top:12px;font-size:12px;color:#666;">Or email: <a href="mailto:shawnlin@laingarments.com" style="text-decoration:underline;">shawnlin@laingarments.com</a></p>
     </form>
 </section>
 
@@ -289,7 +279,7 @@
         <div class="footer-col">
             <h4>Laien Bridal</h4>
             <p>Premier wedding gown manufacturer.</p>
-            <p>Business Mode: OEM / ODM</p>
+            <p>Business Mode: OEM / ODM · Wholesale</p>
             <p>Production Address: Panyu District, Guangzhou, China</p>
         </div>
         <div class="footer-col">
@@ -310,7 +300,7 @@
     </div>
 </footer>
 
-<a href="https://wa.me/8617551350093" target="_blank" class="wa-float">
+<a href="https://wa.me/8617551350093?text=Hi%2C%20I%20am%20interested%20in%20Laien%20Bridal%20gowns.%20Please%20send%20wholesale%20price%20and%20catalog." target="_blank" class="wa-float" onclick="gtag('event','click_whatsapp',{location:'float'});">
     <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L0 24l6.335-1.662c1.746.953 3.71 1.458 5.705 1.459h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
     <span>Chat with Us</span>
 </a>
@@ -318,30 +308,32 @@
 <div id="lightbox">
     <button class="lb-close" onclick="closeLightbox()">&times;</button>
     <img id="lbImg" src="" alt="">
+    <div id="lbInfo"></div>
 </div>
 
 <script>
 const STYLES = [
-  { code: 'DASHI-01', name: 'Premium Lace Ball Gown', tags: 'Luxury Collection', price: '$399.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SHU-12', name: 'Elegant Red Bridal Gown', tags: 'Ready to Ship', price: '$299.00 USD', series: 'collection', imgs: 1 },
-  { code: 'L-001', name: 'Premium Bridal Gown', tags: 'Luxury Collection', price: '$399.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-01', name: 'Satin Ball Gown', tags: 'Ready to Ship', price: '$190.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-02', name: 'Lace Mermaid Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-03', name: 'Off-Shoulder Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-04', name: 'Sweetheart A-Line', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-05', name: 'Strapless Ball Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-06', name: 'Backless Wedding Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-07', name: 'Classic Lace Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-08', name: 'Tulle Princess Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-09', name: 'V-Neck Bridal Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-10', name: 'Minimalist Satin Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 },
-  { code: 'SU-11', name: 'Lace Sleeve Gown', tags: 'Ready to Ship', price: '$280.00 USD', series: 'collection', imgs: 1 }
+  { code: 'DASHI-01', name: 'Premium Lace Ball Gown', tags: 'Luxury Collection', series: 'collection', imgs: 1 },
+  { code: 'SHU-12', name: 'Elegant Red Bridal Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'L-001', name: 'Premium Bridal Gown', tags: 'Luxury Collection', series: 'collection', imgs: 1 },
+  { code: 'SU-01', name: 'Satin Ball Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-02', name: 'Lace Mermaid Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-03', name: 'Off-Shoulder Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-04', name: 'Sweetheart A-Line', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-05', name: 'Strapless Ball Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-06', name: 'Backless Wedding Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-07', name: 'Classic Lace Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-08', name: 'Tulle Princess Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-09', name: 'V-Neck Bridal Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-10', name: 'Minimalist Satin Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 },
+  { code: 'SU-11', name: 'Lace Sleeve Gown', tags: 'Ready to Ship', series: 'collection', imgs: 1 }
 ];
 
 const FILTERS = [ ['all','All Collection'] ];
 const productsEl = document.getElementById('products');
 
 productsEl.innerHTML = STYLES.map(s => {
+  const waText = encodeURIComponent(`Hi, I'm interested in bridal style ${s.code} (${s.name}). Please send me the wholesale price, MOQ and shipping cost.`);
   return `
   <article class="product show" data-series="${s.series}" data-code="${s.code}">
     <div class="product-img">
@@ -350,8 +342,13 @@ productsEl.innerHTML = STYLES.map(s => {
     </div>
     <div class="product-info">
       <h3>${s.name}</h3>
-      <div class="price">${s.price}</div>
-      <p>${s.tags} · MOQ 1 pc</p>
+      <div class="inquiry-note">Factory Wholesale Price: Inquiry</div>
+      <p>${s.tags} · MOQ 1 pc Sample Available</p>
+      <a href="https://wa.me/8617551350093?text=${waText}" target="_blank"
+         onclick="event.stopPropagation(); gtag('event','click_whatsapp',{item_id:'${s.code}',location:'product_card'});"
+         class="wa-product-btn">
+         Inquire on WhatsApp
+      </a>
     </div>
   </article>`;
 }).join('');
@@ -363,19 +360,34 @@ document.getElementById('hamburger').addEventListener('click', () => {
   document.getElementById('navLinks').classList.toggle('open');
 });
 
-function openLightbox(src) {
+function openLightbox(src, code, name, tags) {
   document.getElementById('lbImg').src = src;
-  document.getElementById('lightbox').classList.add('active');
+  const lb = document.getElementById('lightbox');
+  const info = document.getElementById('lbInfo');
+  const waText = encodeURIComponent(`Hi, I'm interested in bridal style ${code} (${name}). Please send wholesale price, MOQ and shipping cost.`);
+  info.innerHTML = `
+    <h3>${name} (${code})</h3>
+    <p>${tags} · Factory Wholesale Price: Inquiry · MOQ 1 pc Sample Available</p>
+    <a href="https://wa.me/8617551350093?text=${waText}" target="_blank"
+       onclick="gtag('event','click_whatsapp',{item_id:'${code}',location:'lightbox'});"
+       class="lb-wa-btn">Inquire on WhatsApp</a>
+  `;
+  lb.classList.add('active');
   document.body.style.overflow = 'hidden';
 }
+
 function closeLightbox() {
   document.getElementById('lightbox').classList.remove('active');
   document.body.style.overflow = '';
 }
+
 document.querySelectorAll('.product-img').forEach(wrap => {
-  wrap.addEventListener('click', (e) => {
-    const code = wrap.closest('.product').dataset.code;
-    openLightbox(`${code}.jpg`);
+  wrap.addEventListener('click', () => {
+    const p = wrap.closest('.product');
+    const code = p.dataset.code;
+    const name = p.querySelector('h3').textContent;
+    const styleObj = STYLES.find(x => x.code === code);
+    openLightbox(`${code}.jpg`, code, name, styleObj ? styleObj.tags : '');
   });
 });
 
@@ -384,10 +396,11 @@ document.getElementById('inquiryForm').addEventListener('submit', e => {
   const name = document.getElementById('fname').value;
   const email = document.getElementById('femail').value;
   const style = document.getElementById('fstyle').value || 'General';
-  const qty = document.getElementById('fqty').value || 'Not specified'; // 修复了漏掉的数量
+  const qty = document.getElementById('fqty').value || 'Not specified';
   const msg = document.getElementById('fmsg').value || '';
-  const body = `Name: ${name}%0D%0AEmail: ${email}%0D%0AStyle: ${style}%0D%0AQuantity: ${qty}%0D%0A%0D%0A${msg}`;
-  window.location.href = `mailto:shawnlin@laingarments.com?subject=Inquiry - ${style}&body=${body}`;
+  const text = `Bridal Inquiry\n----------------\nName: ${name}\nEmail: ${email}\nStyle: ${style}\nQuantity: ${qty}\nMessage: ${msg}`;
+  gtag('event','submit_inquiry',{style:style});
+  window.open(`https://wa.me/8617551350093?text=${encodeURIComponent(text)}`, '_blank');
 });
 </script>
 </body>
